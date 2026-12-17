@@ -1,0 +1,21 @@
+# 原始相册备份（体积大，不进入仓库）
+_backup_original/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+Desktop.ini
+.idea/
+.vscode/
+
+# 本地运行时 / 语义化缓存（由 meme_manager 生成）
+semantic_indexes/
+index_manifest.json
+meme_pack_export.json
+*.tmp
+*.bak
+*.log
+__pycache__/
+
+# 本地人工分类器（仅本地工具，不随包发布）
+classifier.html

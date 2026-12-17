@@ -1,0 +1,4716 @@
+{
+  "schema_version": "2.0",
+  "pack_id": "sakiko-meme-pack",
+  "images": {
+    "44d5c85b1f20a95572ab3ed0cabb6bce30fa66178b4e0a4b7f508b0c14efe4ea": {
+      "entry_id": "44d5c85b1f20a95572ab3ed0cabb6bce30fa66178b4e0a4b7f508b0c14efe4ea",
+      "content_sha256": "64cc286ee2c900ecf0bb1da48f55b4f79362644eebef5a1c7b7d47b840ddb4f0",
+      "relative_path": "memes/angry/001.gif",
+      "category": "angry",
+      "caption": "紫角祥子竖起手指，半眯着眼，一脸不爽地催促或抱怨。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "angry",
+        "arknights",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "ab719bb65f71f147e3009b9789e7ac45b008666ad368f11de0f44e0b6c404eb1": {
+      "entry_id": "ab719bb65f71f147e3009b9789e7ac45b008666ad368f11de0f44e0b6c404eb1",
+      "content_sha256": "ea623597b4349514fab69987959523215782011ee4c958656622a5149e6dbc56",
+      "relative_path": "memes/sad/001.gif",
+      "category": "sad",
+      "caption": "祥子趴在写有“求收养”的纸牌后，眼含泪光，一副可怜兮兮求助的样子。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "sad",
+        "arknights",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "53e7cc497f28f43cbbf7c37739730d2b47ce68ce3be05c88376daab8a8a6b59f": {
+      "entry_id": "53e7cc497f28f43cbbf7c37739730d2b47ce68ce3be05c88376daab8a8a6b59f",
+      "content_sha256": "c0cd7738296c4fb5617346f30a63c16fa72de20b50c56ed3fd87a8b3cf329401",
+      "relative_path": "memes/teasing/001.gif",
+      "category": "teasing",
+      "caption": "紫角祥子露出温柔的微笑，随后表情渐渐黑下来，像在暗暗得意。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "teasing",
+        "arknights",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "59dfa11d21b925a4e8d4053ddfe8fda392567ffdd273191b9f46058fdb2292b9": {
+      "entry_id": "59dfa11d21b925a4e8d4053ddfe8fda392567ffdd273191b9f46058fdb2292b9",
+      "content_sha256": "833fb55778bfa272dc5633a3c0c9430bea909711559d9e3f6e3cf65509e06ca9",
+      "relative_path": "memes/cool/001.gif",
+      "category": "cool",
+      "caption": "紫角祥子捧着杯子喝饮料，眼神酷酷的。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "cool",
+        "arknights",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "606530e0b5d77d75b420eef782b409059276db48a22e3c5ff8399053afea50d5": {
+      "entry_id": "606530e0b5d77d75b420eef782b409059276db48a22e3c5ff8399053afea50d5",
+      "content_sha256": "80eea881ccff63d28637460c7d233231b0ec3d4e006e3310975c5b7d83cef3d3",
+      "relative_path": "memes/dazed/001.gif",
+      "category": "dazed",
+      "caption": "紫角祥子小小一只站在暗色背景中，半睁着眼，表情呆滞无言。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "dazed",
+        "arknights",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "9053a04395e79a8737d907d62a0c4a52b083d1bc5fbb7ead52bb1cd447131948": {
+      "entry_id": "9053a04395e79a8737d907d62a0c4a52b083d1bc5fbb7ead52bb1cd447131948",
+      "content_sha256": "9894d3ce9e05cce1dcef9bbb8bce8f53829ab11f634206999dd6f3c6c9901466",
+      "relative_path": "memes/dazed/002.gif",
+      "category": "dazed",
+      "caption": "紫角祥子举着一张白色圆纸片，眼神半眯，露出略带得意的坏笑。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "dazed",
+        "arknights",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "22e2e7cfe47c536c41f21ca3dc5889001bc46ee1a25a4d5b989cf3c899513c5b": {
+      "entry_id": "22e2e7cfe47c536c41f21ca3dc5889001bc46ee1a25a4d5b989cf3c899513c5b",
+      "content_sha256": "6f55e5d7636177190a54f63b103bc939fd5a2e8eb75779834460a1b7e399a5f7",
+      "relative_path": "memes/shy/001.gif",
+      "category": "shy",
+      "caption": "紫角祥子双手合在胸前，眼神闪亮带笑，显得期待又开心。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "shy",
+        "arknights",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "74bd4c706ca0f611eb98c4fcae49ab7cda068fb9b0242d5d58456450ebf6ebc0": {
+      "entry_id": "74bd4c706ca0f611eb98c4fcae49ab7cda068fb9b0242d5d58456450ebf6ebc0",
+      "content_sha256": "2be61753b4a0bbf6ba389b9134219cb7d97d4280a7e9d6ce95990df8b045bae5",
+      "relative_path": "memes/confused/001.gif",
+      "category": "confused",
+      "caption": "紫角祥子双手合十放在胸前，开心地眯眼微笑，像是在许愿或道谢。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "confused",
+        "arknights",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "9fdf866f24731952f4511312e2cad605900a11c7f58d36bdbe7989db40a11d53": {
+      "entry_id": "9fdf866f24731952f4511312e2cad605900a11c7f58d36bdbe7989db40a11d53",
+      "content_sha256": "bcc58dd3d7fa635724f64a2fd6aef017003bd46ce0c783a642e2f72587428327",
+      "relative_path": "memes/teasing/002.gif",
+      "category": "teasing",
+      "caption": "紫角祥子先把手放在嘴边，随后瞪大双眼、冒出汗滴，一副惊慌失措的样子。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "teasing",
+        "arknights",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "d7b22c21ae768d380994c684b3e704993b94fcbe931e9c63afe783789e32b7fb": {
+      "entry_id": "d7b22c21ae768d380994c684b3e704993b94fcbe931e9c63afe783789e32b7fb",
+      "content_sha256": "1c8869aab24d06aa1ad8c5f6aa765c46cafb463b7f242e8992841e5eb86941ae",
+      "relative_path": "memes/sad/002.gif",
+      "category": "sad",
+      "caption": "紫角祥子紧闭双眼、咬紧牙关，脸上挂着泪珠，正在委屈地哭泣。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "sad",
+        "arknights",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "164c9e740141d0d3caea77a5428f3583a9524d71512fd96ca23a11ce88446c49": {
+      "entry_id": "164c9e740141d0d3caea77a5428f3583a9524d71512fd96ca23a11ce88446c49",
+      "content_sha256": "bdedffa79a0b48e97ddb031a44e707ade3554264ee048866a62cba60459494dc",
+      "relative_path": "memes/dazed/003.gif",
+      "category": "dazed",
+      "caption": "紫角祥子闭眼微笑，一只手掩在嘴边，像在轻轻偷笑。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "dazed",
+        "arknights",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "42a9be9556a79b894f7c9789ed42057b5bfd25f06e076dd0de071f9954210c32": {
+      "entry_id": "42a9be9556a79b894f7c9789ed42057b5bfd25f06e076dd0de071f9954210c32",
+      "content_sha256": "a69795612a90d0deb4b88d4918f8af7130970faf9313e23122751d85460c516a",
+      "relative_path": "memes/dazed/004.gif",
+      "category": "dazed",
+      "caption": "紫角祥子竖起一根手指，半眯着眼微笑，像在得意地讲解或提醒。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "dazed",
+        "arknights",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "4a47f8c0cdf37a98fbc4694911efe641fa6c991e3faf065aad5398c379f5e960": {
+      "entry_id": "4a47f8c0cdf37a98fbc4694911efe641fa6c991e3faf065aad5398c379f5e960",
+      "content_sha256": "b18be0aeb1a7a572fd9682723b681726d590d9d1b129f84151ede7756d1efa3f",
+      "relative_path": "memes/cool/002.gif",
+      "category": "cool",
+      "caption": "紫角祥子捧着绿色杯子和饭团，闭眼酷酷地吃喝。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "cool",
+        "arknights",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "7eb4ae45dae0b28f687863de465f40ee6896a7fc10741af8c8b90da18587aae0": {
+      "entry_id": "7eb4ae45dae0b28f687863de465f40ee6896a7fc10741af8c8b90da18587aae0",
+      "content_sha256": "6a270ba3d03b57d51f2f46b3721cdafa604f33a0198792a1d9ff50fda7d9ee47",
+      "relative_path": "memes/affection/001.gif",
+      "category": "affection",
+      "caption": "紫角祥子闭着眼睛、脸颊泛红，手靠近嘴边，露出害羞的笑意。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "affection",
+        "arknights",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "05b9c7b446839e7e23141b9254cc67d08da0da2f2dee60e004182bcbf0491908": {
+      "entry_id": "05b9c7b446839e7e23141b9254cc67d08da0da2f2dee60e004182bcbf0491908",
+      "content_sha256": "9dd726b785f14b595c4a22e5489f5c08ae38e6034039bdec3423dadfa846f8b6",
+      "relative_path": "memes/peek/001.gif",
+      "category": "peek",
+      "caption": "紫角祥子举着一块灰色牌子遮住大半张脸，只露出半眯的双眼。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "peek",
+        "arknights",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "fd54ee68646e611ec29e6af77202182e920e827fd32a35fd381aa74f854c88e4": {
+      "entry_id": "fd54ee68646e611ec29e6af77202182e920e827fd32a35fd381aa74f854c88e4",
+      "content_sha256": "47ebf8265b4b09aa944d4db55594332155713e209e12b39a093fb19c2ad214a5",
+      "relative_path": "memes/reply/001.gif",
+      "category": "reply",
+      "caption": "紫角祥子拿着橙色零食袋递给对方，像在回应或分享。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "reply",
+        "arknights",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "2554198e6148ca9f375db23bc1f5072660d83d7f9b4de1171ca675dec003093c": {
+      "entry_id": "2554198e6148ca9f375db23bc1f5072660d83d7f9b4de1171ca675dec003093c",
+      "content_sha256": "0cea7351a16e259975c9988376b0fdd03eb0d6205ae055157181a98a3244957b",
+      "relative_path": "memes/refusal/001.gif",
+      "category": "refusal",
+      "caption": "紫角祥子闭着眼睛摆手，表示不要、拒绝。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "refusal",
+        "arknights",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "7793229ed99cbf75225175b3377c81fa775570e65cf482b7ab3d0b5d52da0d62": {
+      "entry_id": "7793229ed99cbf75225175b3377c81fa775570e65cf482b7ab3d0b5d52da0d62",
+      "content_sha256": "b824edee9dc246314c58e712a1e8c56db8ef5d47c769b64e0367d7adc802fcc8",
+      "relative_path": "memes/happy/001.gif",
+      "category": "happy",
+      "caption": "紫角祥子睁大圆圆的眼睛，双手向外摊开，露出开朗的笑容。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "happy",
+        "arknights",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "dbfd84e34a6a4955d275793b9377f23447249919f0548d9dbfac52db75ba75b1": {
+      "entry_id": "dbfd84e34a6a4955d275793b9377f23447249919f0548d9dbfac52db75ba75b1",
+      "content_sha256": "a2ee18ab59c8cfe9d3e48730bf27dcace40e65787ee703ab94d9045b7442d043",
+      "relative_path": "memes/happy/002.gif",
+      "category": "happy",
+      "caption": "紫角祥子微微歪头，睁着大眼睛露出温和的浅笑。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "happy",
+        "arknights",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "e7ceeb6b897319dcf002736b6ac1ef15539d754bd6c0bf3b014f287d6d12c9de": {
+      "entry_id": "e7ceeb6b897319dcf002736b6ac1ef15539d754bd6c0bf3b014f287d6d12c9de",
+      "content_sha256": "4e2bc99437f9c6128811d8d219fbe6d3a7596b6f158553dead2fc035d1dddfb9",
+      "relative_path": "memes/surprised/001.gif",
+      "category": "surprised",
+      "caption": "紫角祥子双手握在胸前，眼睛闪闪发亮、脸颊泛红，显得害羞又心动。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "surprised",
+        "arknights",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "713c0991795d29733a9183213051c3213bfe43bff031ebc7d73e65fa17351336": {
+      "entry_id": "713c0991795d29733a9183213051c3213bfe43bff031ebc7d73e65fa17351336",
+      "content_sha256": "7bbfe18fcd53933a86f33a225aa795fc96daf86194c351ee442da67e723ea2bb",
+      "relative_path": "memes/confused/002.gif",
+      "category": "confused",
+      "caption": "紫角祥子头顶冒出橙色问号，闭眼笑着，一脸不解又疑惑。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "confused",
+        "arknights",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "ccc87e7d7999feb9315224b9b95b4909c59097149fd256c51bf4652ef7804746": {
+      "entry_id": "ccc87e7d7999feb9315224b9b95b4909c59097149fd256c51bf4652ef7804746",
+      "content_sha256": "5e6a0f433f4b0036e42ba9ca3873de8a0b28a6920767ee9be89e00e2980fc2c4",
+      "relative_path": "memes/happy/003.gif",
+      "category": "happy",
+      "caption": "紫角祥子双眼冒着星星般的光，双手握在胸前，满脸期待和惊喜。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "happy",
+        "arknights",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "efc48a885d3f9a1b6b351c4a9a19d8b87a399cd78645e23520564aec0c8030d0": {
+      "entry_id": "efc48a885d3f9a1b6b351c4a9a19d8b87a399cd78645e23520564aec0c8030d0",
+      "content_sha256": "b584e4fcbcba14b4c0f6d2ce413e9b5c16ca16b6f88a5c4b702a44752b5877e7",
+      "relative_path": "memes/affection/002.gif",
+      "category": "affection",
+      "caption": "紫角祥子双眼变成粉色爱心，脸颊旁飘着爱心，双手捧脸，一脸迷恋。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "affection",
+        "arknights",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "7165cfb9a1681e49bd590e51c0f5b47bc6c8101b6134a1adfa75441f1611a061": {
+      "entry_id": "7165cfb9a1681e49bd590e51c0f5b47bc6c8101b6134a1adfa75441f1611a061",
+      "content_sha256": "c04cbb0c48552c2a037985abed071e0e2ad2300efcd28d5d8a3b2f71a30ec7fd",
+      "relative_path": "memes/angry/002.gif",
+      "category": "angry",
+      "caption": "紫角祥子先是半睁着眼面无表情，随后脸色发黑、头上冒出红色怒气符号，明显生气了。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "angry",
+        "arknights",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "866667dcecc35398faa3a7b7dd91d2d2c3b0766268ab0d47a0c14c2a09a15832": {
+      "entry_id": "866667dcecc35398faa3a7b7dd91d2d2c3b0766268ab0d47a0c14c2a09a15832",
+      "content_sha256": "510d7b027ad97c5af4c17d2c01269a9ed84656268e6444eb4c248c832ddd934d",
+      "relative_path": "memes/teasing/003.gif",
+      "category": "teasing",
+      "caption": "紫角祥子坐在电脑前办公，面前放着笔记本电脑，表情平静。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "teasing",
+        "arknights",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "1511ffe4bc989ef03559074f634b9971a5e95d487f71b5034cb2b7d777266caa": {
+      "entry_id": "1511ffe4bc989ef03559074f634b9971a5e95d487f71b5034cb2b7d777266caa",
+      "content_sha256": "f053cc939df4dc064c644b5a0f57f82055c0a983e341fb46e63c07906ba4b19d",
+      "relative_path": "memes/dazed/005.gif",
+      "category": "dazed",
+      "caption": "紫角祥子闭眼灿烂微笑，抬手向人挥手打招呼。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "dazed",
+        "arknights",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "625fe60e53fc4c5cedff2b33e4e72b4a917d22d54e5ba3bea79c02d475349a93": {
+      "entry_id": "625fe60e53fc4c5cedff2b33e4e72b4a917d22d54e5ba3bea79c02d475349a93",
+      "content_sha256": "d7e4959133ba1fcfc129c2622928c2ca3624fd49d1928cfbf9113b4d99e6c259",
+      "relative_path": "memes/money/001.gif",
+      "category": "money",
+      "caption": "祥子举着白板，上面显示“可用余额(元) 0.00”，一副余额不足的搞笑样子。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "money",
+        "arknights",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "479b01e4cbd49fa687e86029adcb2675df5afc230a9dfe942db4fcb815963a69": {
+      "entry_id": "479b01e4cbd49fa687e86029adcb2675df5afc230a9dfe942db4fcb815963a69",
+      "content_sha256": "f4a3c80f02a4527ce851f3f4bb09b184271799a4149e08d4d5f62cdf463babc3",
+      "relative_path": "memes/surprised/002.gif",
+      "category": "surprised",
+      "caption": "紫角祥子闭着眼睛、眉头微皱，脸上带着红晕，一副不好意思的模样。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "surprised",
+        "arknights",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "7addec2ebdb82d0491f06a47615b9950371ca59b8b6f6f44664ee7eac5051ee7": {
+      "entry_id": "7addec2ebdb82d0491f06a47615b9950371ca59b8b6f6f44664ee7eac5051ee7",
+      "content_sha256": "4523d3a56bbec5c149e8b09bc594c98732e188c35438fb5773dbe5e8efb23779",
+      "relative_path": "memes/sad/003.gif",
+      "category": "sad",
+      "caption": "紫角祥子闭眼微笑，双手叉腰，显得自信又满意。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "sad",
+        "arknights",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "b376340ff0b99be55193b6a69a2d5c160fe17ef6369d3eeb03bd4319a56e4893": {
+      "entry_id": "b376340ff0b99be55193b6a69a2d5c160fe17ef6369d3eeb03bd4319a56e4893",
+      "content_sha256": "b53dbff52c61ff85082c44da5a1c562dec78cba18c91dcb753828f37deb11e79",
+      "relative_path": "memes/surprised/003.gif",
+      "category": "surprised",
+      "caption": "紫角祥子瞪大双眼、脸色发白、嘴巴微张，像被吓到或惊呆了。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "surprised",
+        "arknights",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "444bc104a7f2b1cf8a4f3326352a7f47d494b403d5c089ab2d2cae531841ff02": {
+      "entry_id": "444bc104a7f2b1cf8a4f3326352a7f47d494b403d5c089ab2d2cae531841ff02",
+      "content_sha256": "4e76b888dfe56bb4fec8902e4b487eb90724ccdbec4b61d6c65e096432d2285b",
+      "relative_path": "memes/cheer/001.gif",
+      "category": "cheer",
+      "caption": "紫角祥子笑着举起红色“100”满分牌，一脸得意，像在给人打满分。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "cheer",
+        "arknights",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "b877007210c26c2391530392810be869549be1404ae7f6950c5febb07f80c01b": {
+      "entry_id": "b877007210c26c2391530392810be869549be1404ae7f6950c5febb07f80c01b",
+      "content_sha256": "a147aeb6be80ccdca4bbc70b1d14e7467ab66efaa39701da110898bc56ec29bd",
+      "relative_path": "memes/panic/001.gif",
+      "category": "panic",
+      "caption": "紫角祥子紧闭双眼、张大嘴巴，脸上挂着泪珠，像在委屈地大哭。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "panic",
+        "arknights",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "f479bc48029754d75ede4be6b045ef0fbf5c183fc972f099d325cf34b33848df": {
+      "entry_id": "f479bc48029754d75ede4be6b045ef0fbf5c183fc972f099d325cf34b33848df",
+      "content_sha256": "84fffcea1ed196955ab44722dc50881aed23018e5e0c72182862cc3755350246",
+      "relative_path": "memes/teasing/004.gif",
+      "category": "teasing",
+      "caption": "紫角祥子闭着眼睛露出满足又带点得意的微笑。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "teasing",
+        "arknights",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "ed9b5e1b02cdf81d0f4d029ebdb7179e88150d6739aa83ebaef07030022a6856": {
+      "entry_id": "ed9b5e1b02cdf81d0f4d029ebdb7179e88150d6739aa83ebaef07030022a6856",
+      "content_sha256": "dce849e12964ae79195bacdb64a27696b454aa4064d5c237347c708f28653807",
+      "relative_path": "memes/chill/001.gif",
+      "category": "chill",
+      "caption": "紫角祥子闭眼微笑，端着小茶杯优雅地喝茶。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "chill",
+        "arknights",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "693f916be51cfd95493a5216c68d39d209f45609498be7dc41d48b45d3c9eaa0": {
+      "entry_id": "693f916be51cfd95493a5216c68d39d209f45609498be7dc41d48b45d3c9eaa0",
+      "content_sha256": "390f2fa7ed897cbb0a999575352215eb43e842538e312abf2431639bf43d93f1",
+      "relative_path": "memes/happy/004.gif",
+      "category": "happy",
+      "caption": "紫角祥子双眼闪亮、张嘴大笑，双手开心地举在脸颊旁。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "happy",
+        "arknights",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "15afbccf2a4632e1fdd1bb68d8f6ee004d0cccf4516e057a4a3880145b3b35e9": {
+      "entry_id": "15afbccf2a4632e1fdd1bb68d8f6ee004d0cccf4516e057a4a3880145b3b35e9",
+      "content_sha256": "879bf1dd1042f521b089abe6148a6dab7a4892c2daaf301f7038c698e9699600",
+      "relative_path": "memes/panic/002.gif",
+      "category": "panic",
+      "caption": "紫角祥子眼眶含泪、眉头微蹙，双手握在胸前，委屈又无助。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "panic",
+        "arknights",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "ac43015f4cff4e46a4098fdb8d63ab50335111d1b56f16afb13af83c8f469a27": {
+      "entry_id": "ac43015f4cff4e46a4098fdb8d63ab50335111d1b56f16afb13af83c8f469a27",
+      "content_sha256": "3b7570547b26b73b3e42d6fa95ab0cf96770309a08138b8d7fe3efc59ba4dc88",
+      "relative_path": "memes/confused/003.gif",
+      "category": "confused",
+      "caption": "紫角祥子一手托腮、手指抵着下巴，抬眼思考，一脸疑惑。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "confused",
+        "arknights",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "7bce9791e38ec5f24e5e47196883b7015b96cb59128ee786dc643f8b7b5d93f8": {
+      "entry_id": "7bce9791e38ec5f24e5e47196883b7015b96cb59128ee786dc643f8b7b5d93f8",
+      "content_sha256": "7e6194d9675f6b0eb63d0478e4c8561139c75ae5b1f3ee0d385e8cba5d1b12df",
+      "relative_path": "memes/cheer/002.gif",
+      "category": "cheer",
+      "caption": "紫角祥子笑着竖起大拇指，周围闪着光芒，热情地点赞。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "cheer",
+        "arknights",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "76a9ae14967f95ffa8985d12c1dafac01efd65cb6e6d2c98962940acb7c37d7f": {
+      "entry_id": "76a9ae14967f95ffa8985d12c1dafac01efd65cb6e6d2c98962940acb7c37d7f",
+      "content_sha256": "4392e35dbf893fa36511d3d3a4690262c6b36aeb21a130685e177373adc4ade9",
+      "relative_path": "memes/refusal/002.gif",
+      "category": "refusal",
+      "caption": "紫角祥子半眯着眼伸出手指直指前方，表情严肃冷淡，像在制止或拒绝。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "refusal",
+        "arknights",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "8ab1f8f923067a022bc0fb9cc8bd721b4b3a941e4d499fa6d5f1bd594a088fde": {
+      "entry_id": "8ab1f8f923067a022bc0fb9cc8bd721b4b3a941e4d499fa6d5f1bd594a088fde",
+      "content_sha256": "d275c85c934fa36667ca4109e86a5cfd0ec64888ba6e1f5e8213f88ba7b4ae3c",
+      "relative_path": "memes/dazed/006.gif",
+      "category": "dazed",
+      "caption": "紫角祥子缩在黄色碗里，闭眼微笑，旁边立着写有“区”字的牌子。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "dazed",
+        "arknights",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "17bb544781166f0b421c668568ca90cb822fbc99cd735d710b0d315557379941": {
+      "entry_id": "17bb544781166f0b421c668568ca90cb822fbc99cd735d710b0d315557379941",
+      "content_sha256": "8763af9579241cac2936b8d3ad42ad91d192390d7cc3cb27a88268fbf03cea3b",
+      "relative_path": "memes/cheer/003.gif",
+      "category": "cheer",
+      "caption": "紫角祥子缩在黄色碗里，闭眼微笑，旁边立着写有“弃”字的牌子。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "cheer",
+        "arknights",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "6b34fcf543e40a6a83041705edba1a2ffd5088b42f0a3291835da4b5477fbd23": {
+      "entry_id": "6b34fcf543e40a6a83041705edba1a2ffd5088b42f0a3291835da4b5477fbd23",
+      "content_sha256": "d6d6172df867e21051302a9a79610c5cbf6d2e901de6ee78d2c6ad41910b708b",
+      "relative_path": "memes/dazed/007.gif",
+      "category": "dazed",
+      "caption": "黄色碗里的紫角祥子旁边写着“咋了”，像是困惑地询问。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "dazed",
+        "arknights",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "42c285555e2c9e19b7cec17aa740808d7c2faf1b1db5ed2dcf1edd19de9c68d2": {
+      "entry_id": "42c285555e2c9e19b7cec17aa740808d7c2faf1b1db5ed2dcf1edd19de9c68d2",
+      "content_sha256": "5f473b7371ae6a9a309cf19075cd0f5e14991693e6e419145ed2b65f88aeca04",
+      "relative_path": "memes/confused/004.gif",
+      "category": "confused",
+      "caption": "紫角祥子头顶橙色问号，手指抵着下巴，眼睛睁大，一脸疑惑。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "confused",
+        "arknights",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "d2ab8896e11aef86a77f59d19ea45b59422e9b71bdd347d48b6072be8e6cad4a": {
+      "entry_id": "d2ab8896e11aef86a77f59d19ea45b59422e9b71bdd347d48b6072be8e6cad4a",
+      "content_sha256": "3192b9160b9ca97ffb92f11594600ad14b7e9ea4737a8ac9a1feeeddbf199976",
+      "relative_path": "memes/happy/005.gif",
+      "category": "happy",
+      "caption": "紫角祥子缩在黄色碗里闭眼笑，旁边牌子写着“不赖”，是在夸赞。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "happy",
+        "arknights",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "f4928377ff662ce0a8bb8f5b7bfe798b3f7ea36d1e6b771577ed625897287169": {
+      "entry_id": "f4928377ff662ce0a8bb8f5b7bfe798b3f7ea36d1e6b771577ed625897287169",
+      "content_sha256": "430ccef8bfdb225198e3e8ce8a3bd680d2c2260c20b5bf0e4b0890b2b19ad30d",
+      "relative_path": "memes/cool/003.gif",
+      "category": "cool",
+      "caption": "紫角祥子戴着耳机随音乐摇摆，闭眼陶醉，样子很酷。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "cool",
+        "arknights",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "6a345655fb0615df48c197b31ba4a80e3a418754c1c58cd6e6a2d37ee83716f6": {
+      "entry_id": "6a345655fb0615df48c197b31ba4a80e3a418754c1c58cd6e6a2d37ee83716f6",
+      "content_sha256": "ca0a9b7f1614428b35f09aa28c77c9721e1e3f027c135f63b1c584f5d2bbf0fa",
+      "relative_path": "memes/cool/004.gif",
+      "category": "cool",
+      "caption": "紫角祥子闭上眼睛、手指点在下巴上，露出得意又自信的微笑。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "cool",
+        "arknights",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "72fa40444ae9428874bc5e82e7d4c39ba9041b421b5ea421c9b38890f793f7b7": {
+      "entry_id": "72fa40444ae9428874bc5e82e7d4c39ba9041b421b5ea421c9b38890f793f7b7",
+      "content_sha256": "41c14b3c782086c944902eebfe0771a6b7fa25b8dc5abe0c7575983cdd190884",
+      "relative_path": "memes/money/002.gif",
+      "category": "money",
+      "caption": "紫角祥子捧着账单/计算器，为钱的事发愁或计算。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "money",
+        "arknights",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "9722a8f26b91ff35a77ffc94fee5c674417e40719889ba43e856e577190b8f58": {
+      "entry_id": "9722a8f26b91ff35a77ffc94fee5c674417e40719889ba43e856e577190b8f58",
+      "content_sha256": "2128f8d25bde01bdb821308293b23bdd97440be4372c96ea3687354d9b32b9c3",
+      "relative_path": "memes/cheer/004.gif",
+      "category": "cheer",
+      "caption": "紫角祥子抱着金色铃铛，闭眼开心大笑，喜庆又满足。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "cheer",
+        "arknights",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "181c1ef151ff283f5426bb136b26d1228808d1403d509d4d35e38b3390608966": {
+      "entry_id": "181c1ef151ff283f5426bb136b26d1228808d1403d509d4d35e38b3390608966",
+      "content_sha256": "6ee58c5b1ce204037a28a109f93f7ff392380dbc71fc19799f2a74d0d60683bc",
+      "relative_path": "memes/happy/006.gif",
+      "category": "happy",
+      "caption": "紫角祥子露出大大的露齿笑容，眼睛眯成弯月，非常开心。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "happy",
+        "arknights",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "0bd76d6a80a2bfbb6ac07aad136314adbbf37ca294042a9c5176cb05c7c3c33a": {
+      "entry_id": "0bd76d6a80a2bfbb6ac07aad136314adbbf37ca294042a9c5176cb05c7c3c33a",
+      "content_sha256": "eaed6d8aac156f4d655e13851418161ef118d7b18d92cdb071b7818bff7be9b9",
+      "relative_path": "memes/fun/001.gif",
+      "category": "fun",
+      "caption": "紫角祥子半眯眼看着前方，伸手指指点点，露出调皮的笑意。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "fun",
+        "arknights",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "ac05605d86d22c574ccff957f0c0231372b3b62a7f000c1ef6321cdb1923ce66": {
+      "entry_id": "ac05605d86d22c574ccff957f0c0231372b3b62a7f000c1ef6321cdb1923ce66",
+      "content_sha256": "bc1dc6541e6e30ee111e1fc7a323bc8597053189b270349987d9d4aabde26bc7",
+      "relative_path": "memes/fun/002.gif",
+      "category": "fun",
+      "caption": "紫角祥子得意地伸手指向前方，张嘴笑着，像是在调侃对方。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "fun",
+        "arknights",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "1ceffc5f1f4867762371f51e2ce00ba3226b309cd5d52294d85a740728c4edb7": {
+      "entry_id": "1ceffc5f1f4867762371f51e2ce00ba3226b309cd5d52294d85a740728c4edb7",
+      "content_sha256": "5c5d86ed459c950a1ea16d1cbcfae30ef9c75d399ef38294492606aa64b9bb69",
+      "relative_path": "memes/sad/004.gif",
+      "category": "sad",
+      "caption": "紫角祥子被困在栏杆后，张嘴大喊，神情委屈又焦急。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "sad",
+        "arknights",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "8d4953540a29107aebdfa38d9091df78fa2f114aacc6b340117d7b63fb6852ff": {
+      "entry_id": "8d4953540a29107aebdfa38d9091df78fa2f114aacc6b340117d7b63fb6852ff",
+      "content_sha256": "10be8a1c8783ce6d05878d9551cf1e14877b8747531f8dc986dfff416b9a4df1",
+      "relative_path": "memes/reply/002.gif",
+      "category": "reply",
+      "caption": "紫角祥子抬起手挥了挥，神情平静友善，像在打招呼。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "reply",
+        "arknights",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "2308cada63789eb9f473409d8d1555bcc17635826c8908cffdf5ca66b28e523b": {
+      "entry_id": "2308cada63789eb9f473409d8d1555bcc17635826c8908cffdf5ca66b28e523b",
+      "content_sha256": "3fc94ee8c450bd65c124d26eb3424ba4e74b4940e78be1ee3dae1677dfbd79bf",
+      "relative_path": "memes/fun/003.gif",
+      "category": "fun",
+      "caption": "紫角祥子拿着黑色小道具玩耍，半眯着眼笑得很开心。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "fun",
+        "arknights",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "51809773daba0885fb6a8181950e6b67f8928290ef86372616933a38ae204077": {
+      "entry_id": "51809773daba0885fb6a8181950e6b67f8928290ef86372616933a38ae204077",
+      "content_sha256": "d279f52e4756385f1109893a468ffb83f4c1defb5eb7d2e6734da9aa5f64b2bc",
+      "relative_path": "memes/fun/004.gif",
+      "category": "fun",
+      "caption": "紫角祥子双手举在胸前，掌间浮现一团旋转的紫色漩涡，像在施展魔法或展示奇观。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "fun",
+        "arknights",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "8087e56d857c11df1445e05350a042108217c4e902a77302afd43d4c060f7d2d": {
+      "entry_id": "8087e56d857c11df1445e05350a042108217c4e902a77302afd43d4c060f7d2d",
+      "content_sha256": "dc03a26350b4a4a950fa0145ad71beef414e43eefc36930c571119ea0b466d47",
+      "relative_path": "memes/cool/005.gif",
+      "category": "cool",
+      "caption": "紫角祥子手里拿着绿色杯子和饭团，开心地吃喝。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "cool",
+        "arknights",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "115f505f86319c32c388940a007cae48af0c019b5dbecfaf7677b4e15c913059": {
+      "entry_id": "115f505f86319c32c388940a007cae48af0c019b5dbecfaf7677b4e15c913059",
+      "content_sha256": "397d9fedefb3b39ed025d958e2ab12a7acdc29a1a5209978d549fb52b127a7c2",
+      "relative_path": "memes/dazed/008.gif",
+      "category": "dazed",
+      "caption": "紫角祥子半眯着眼，举着白色圆片遮住嘴，露出狡黠的笑。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "dazed",
+        "arknights",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "bc20ed22603aafa46dc9d5776229f59c2d33376be4624213f2d5f444471d11f0": {
+      "entry_id": "bc20ed22603aafa46dc9d5776229f59c2d33376be4624213f2d5f444471d11f0",
+      "content_sha256": "32578575327dfbf1711053ed450bc258070294cc4002fe76824aae0187b38d37",
+      "relative_path": "memes/happy/007.gif",
+      "category": "happy",
+      "caption": "紫角祥子端坐着露出浅浅的微笑，眼神温和。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "happy",
+        "arknights",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "3b7bcda9cbed26c0b4890f74cdd45a520ad1787984940a82d6d7c36fb5f0d899": {
+      "entry_id": "3b7bcda9cbed26c0b4890f74cdd45a520ad1787984940a82d6d7c36fb5f0d899",
+      "content_sha256": "6d67bfd4816b2a457f32f5158ab1cac7f25e742e8857f9ac0dc086cf5eaae48b",
+      "relative_path": "memes/cheer/005.gif",
+      "category": "cheer",
+      "caption": "紫角祥子闭眼微笑，一只手捂在嘴边，笑得含蓄。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "cheer",
+        "arknights",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "1203df06d76a0ca771faebeda71102ffcc2aa6df66d4b82d9599a17c36f8840b": {
+      "entry_id": "1203df06d76a0ca771faebeda71102ffcc2aa6df66d4b82d9599a17c36f8840b",
+      "content_sha256": "4121a634edbd9ccf4d58229feabe4b89bb09f2d5afadc81394c596e2ef9df81b",
+      "relative_path": "memes/panic/003.gif",
+      "category": "panic",
+      "caption": "紫角祥子眨着一只眼，脸上冒出蓝色汗滴，一副慌张又强装镇定的样子。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "panic",
+        "arknights",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "e44c78dbad14cbfda6b1939d304291a4d57e147c3d120bd9308804aef07c1946": {
+      "entry_id": "e44c78dbad14cbfda6b1939d304291a4d57e147c3d120bd9308804aef07c1946",
+      "content_sha256": "d58d6af29f43d34362515cbe89c637b6df0ec5dd515a506b6fbd223c0813b9fe",
+      "relative_path": "memes/dazed/009.gif",
+      "category": "dazed",
+      "caption": "紫色角的小小祥子站在阴影里，半睁着眼，头顶飘着省略号，一脸无语。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "dazed",
+        "arknights",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "80a25c3c8c5178aacedada859ae894d426c6a66087227352d2d0fa71ea733ee5": {
+      "entry_id": "80a25c3c8c5178aacedada859ae894d426c6a66087227352d2d0fa71ea733ee5",
+      "content_sha256": "e52d7a40bf4cf9742274e9eb3aa22a8d41c6e60b023cb53cd7880fa2084e4b99",
+      "relative_path": "memes/happy/008.gif",
+      "category": "happy",
+      "caption": "紫角祥子双手握在胸前，睁着亮晶晶的眼睛，开心地笑着。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "happy",
+        "arknights",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "d1b4e7b06818cc72599fe565d95b72ed13004985760ff4e870a0154a9de122e4": {
+      "entry_id": "d1b4e7b06818cc72599fe565d95b72ed13004985760ff4e870a0154a9de122e4",
+      "content_sha256": "0f2e7e11b50e9962d719b79a66c8f62aae53eb0cf5efce19b91d8a0718a553f9",
+      "relative_path": "memes/teasing/005.gif",
+      "category": "teasing",
+      "caption": "紫角祥子眼神飘向一旁，表情平静，像是在发呆。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "teasing",
+        "arknights",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "7fa590f562f62840912c388c0b70642cbd1ea707263abc4276a61cf96bb8d567": {
+      "entry_id": "7fa590f562f62840912c388c0b70642cbd1ea707263abc4276a61cf96bb8d567",
+      "content_sha256": "6f107bf9c8fdc80c57c1676ba595aa9ec66e1385bdbd483ff9a6d210f94a6df3",
+      "relative_path": "memes/sad/005.gif",
+      "category": "sad",
+      "caption": "紫角祥子眼眶含泪，小手捂着嘴边，委屈得快哭了。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "sad",
+        "arknights",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "97fc9c5d2bee8c48daa5e9cfcfcf67882057bc12f0c3e0732ad5b71a84eafa32": {
+      "entry_id": "97fc9c5d2bee8c48daa5e9cfcfcf67882057bc12f0c3e0732ad5b71a84eafa32",
+      "content_sha256": "88fe481c4df482d145ea484374246b6db5173a8d200a492713a41a114a1090b6",
+      "relative_path": "memes/confused/005.gif",
+      "category": "confused",
+      "caption": "紫角祥子微微歪头，眼神温柔，带着甜蜜的微笑。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "confused",
+        "arknights",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "642545aef95500edc28781c07da75cfbf84f6d80c2473f4155006c1dcfa4f47e": {
+      "entry_id": "642545aef95500edc28781c07da75cfbf84f6d80c2473f4155006c1dcfa4f47e",
+      "content_sha256": "7538333d4f820a5929509e5e61b24cbd46d75b5aef28fc803f811f8b37cacefb",
+      "relative_path": "memes/cheer/006.gif",
+      "category": "cheer",
+      "caption": "经典造型祥子眨着一只眼，笑着竖起大拇指，周围闪着星光。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "cheer",
+        "classic",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "fdac6156efbfc467c3cd9c40bef52a5628b22418dac71c2683cf6d1edab541fe": {
+      "entry_id": "fdac6156efbfc467c3cd9c40bef52a5628b22418dac71c2683cf6d1edab541fe",
+      "content_sha256": "a2a5f463ef6d6819f9b9505c1159dcf8ebbf9690a4452e0ac31f475808565e49",
+      "relative_path": "memes/affection/003.gif",
+      "category": "affection",
+      "caption": "祥子双眼闪着粉色爱心，脸颊泛红，开心地抬手比心。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "affection",
+        "classic",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "ea2f06f899aceb56756fe40adea5ebd49e771d173231dc504cdb4ab2e93e1157": {
+      "entry_id": "ea2f06f899aceb56756fe40adea5ebd49e771d173231dc504cdb4ab2e93e1157",
+      "content_sha256": "ccf280fae19251a6fb0d5f851a711410a5177ce4174fdda57670a303724ea09f",
+      "relative_path": "memes/confused/006.gif",
+      "category": "confused",
+      "caption": "祥子手指点在下巴上，抬眼思考，神情困惑。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "confused",
+        "classic",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "2b2c7d43ecf449cc63ee8b1f12e4c95cd466f54867fc0776d52d26d0f2684498": {
+      "entry_id": "2b2c7d43ecf449cc63ee8b1f12e4c95cd466f54867fc0776d52d26d0f2684498",
+      "content_sha256": "9b6211eaeac66be01839626f3ce360aaf707ed74cda14e6ff5c784dc97c7e04a",
+      "relative_path": "memes/sad/006.gif",
+      "category": "sad",
+      "caption": "祥子紧闭双眼、张大嘴巴嚎啕大哭，泪水直流。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "sad",
+        "classic",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "2a6a8a16d80db3d14ed2a9cedaa71b72685b57baede3ce9a20937286aa14ac3e": {
+      "entry_id": "2a6a8a16d80db3d14ed2a9cedaa71b72685b57baede3ce9a20937286aa14ac3e",
+      "content_sha256": "419605fdb36b26f44a7edd8d59469ea8c68fbb435d0d37fc86c1531cb4d95ff8",
+      "relative_path": "memes/happy/009.gif",
+      "category": "happy",
+      "caption": "祥子闭着眼睛，安静地睡着，小手搭在身前。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "happy",
+        "classic",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "04b1d94ee4c741e2e80c6e57f5dfa59f10a3d7a48552425e11b0fc6a3588547e": {
+      "entry_id": "04b1d94ee4c741e2e80c6e57f5dfa59f10a3d7a48552425e11b0fc6a3588547e",
+      "content_sha256": "8f1ae7bf9c5647d8faedd29901aa0ae7fa6d1ed07b39d240600cb15de7a27c33",
+      "relative_path": "memes/money/003.gif",
+      "category": "money",
+      "caption": "祥子举着白板，上面显示“可用余额(元) 0.00”，无奈地表示没钱了。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "money",
+        "classic",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "aca14a6903979c56618036e294f7e07a2a99d088868c0958d09ed006944e7bb9": {
+      "entry_id": "aca14a6903979c56618036e294f7e07a2a99d088868c0958d09ed006944e7bb9",
+      "content_sha256": "cc211161f7a96f17032358cd9a8993f594ecec33f3ce1c5d79e0437b8d5f8efc",
+      "relative_path": "memes/cheer/007.gif",
+      "category": "cheer",
+      "caption": "祥子笑着举起红色“100”满分牌，可爱又得意。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "cheer",
+        "classic",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "5a0b669539abd46669fc69a07dd7c4f82a364090fa2d90bd075042160b5aea8c": {
+      "entry_id": "5a0b669539abd46669fc69a07dd7c4f82a364090fa2d90bd075042160b5aea8c",
+      "content_sha256": "d9aaf90d3aa827a5eb1c87d72cba8f901e55f4745351638f8ce2fb24d06e2b7f",
+      "relative_path": "memes/dazed/010.gif",
+      "category": "dazed",
+      "caption": "祥子闭眼侧头，脸颊发红，双手不安地靠近嘴边，一副害羞的样子。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "dazed",
+        "classic",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "040467f3b786521a40db2b7778d12cad2eb56fd527936718cecc71fea6517ed0": {
+      "entry_id": "040467f3b786521a40db2b7778d12cad2eb56fd527936718cecc71fea6517ed0",
+      "content_sha256": "e2bbf962d110e384bee3e677b2c714c62e49e57115ad9de31ae99a6539d97fce",
+      "relative_path": "memes/panic/004.gif",
+      "category": "panic",
+      "caption": "祥子闭紧双眼、咬牙皱眉，像在难受地忍耐。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "panic",
+        "classic",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "e83997ab0304f1b0d086fd832ae6ef067d349ff6bf4084b52c33843e4b3da5ed": {
+      "entry_id": "e83997ab0304f1b0d086fd832ae6ef067d349ff6bf4084b52c33843e4b3da5ed",
+      "content_sha256": "ef1c17933fc97d7ee867b7944fa80d0453e63cf324a1fe115d7bee497ebc53e0",
+      "relative_path": "memes/money/004.gif",
+      "category": "money",
+      "caption": "祥子眼睛发亮，开心地捧着一叠粉色钞票，一副见钱眼开的样子。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "money",
+        "classic",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "88387eb8d787ac27a477fae6a563f8ea77416efff973e06f173f7785b96b5bec": {
+      "entry_id": "88387eb8d787ac27a477fae6a563f8ea77416efff973e06f173f7785b96b5bec",
+      "content_sha256": "6733356addc86e84df6eba41f735be868b714586e236dcfeed4ee5eccdd7c107",
+      "relative_path": "memes/surprised/004.gif",
+      "category": "surprised",
+      "caption": "祥子双眼睁得滚圆，嘴巴张成小圆，整个人惊呆了。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "surprised",
+        "classic",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "1aeab3e46dd70acbdfabb746809a022a683c67a0c4614e3fd0ec609b1144f425": {
+      "entry_id": "1aeab3e46dd70acbdfabb746809a022a683c67a0c4614e3fd0ec609b1144f425",
+      "content_sha256": "0a16633744e2e6bd8d295dfdfde665727b1e2c9dbdf1f2e7014e873c2203184d",
+      "relative_path": "memes/angry/003.gif",
+      "category": "angry",
+      "caption": "祥子半眯着眼，面无表情地看向一边，像是无语到不想说话。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "angry",
+        "classic",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "f6aab8fe24cb5f6cd573b2c282c2c99e4fd99bc954c1bcd8ad2c89efd2077963": {
+      "entry_id": "f6aab8fe24cb5f6cd573b2c282c2c99e4fd99bc954c1bcd8ad2c89efd2077963",
+      "content_sha256": "c168d4816b4fdf77ea1be8d27b63b21089e66888b0a66a0d9a49cf07fa8fa053",
+      "relative_path": "memes/affection/004.gif",
+      "category": "affection",
+      "caption": "祥子睁着亮晶晶的大眼睛，张嘴微笑，心情很好。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "affection",
+        "classic",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "5407ede55c548f96a9799c309c38fd18351e1153de0200f7a1ac9b6d3454eebb": {
+      "entry_id": "5407ede55c548f96a9799c309c38fd18351e1153de0200f7a1ac9b6d3454eebb",
+      "content_sha256": "ac79e80e12f7c065d6add71079a7ff756bc08ef898921cf16d8d337b5211cf83",
+      "relative_path": "memes/teasing/006.gif",
+      "category": "teasing",
+      "caption": "祥子坐在笔记本电脑前认真工作，神情专注。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "teasing",
+        "classic",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "b46ca2770869ef045d6f6fb420547a2d88591b7c3ec5d614e92080db40edd167": {
+      "entry_id": "b46ca2770869ef045d6f6fb420547a2d88591b7c3ec5d614e92080db40edd167",
+      "content_sha256": "d0aeecf293f3067ec71782b78ac8e571309e93206c767186695b870e73d84fcf",
+      "relative_path": "memes/confused/007.gif",
+      "category": "confused",
+      "caption": "祥子闭眼笑着，头顶冒着橙色问号，一脸疑惑。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "confused",
+        "classic",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "1477e315829bd308e7aa3aabd528f3dd422eef366797a8f3cc3db268fe22a3be": {
+      "entry_id": "1477e315829bd308e7aa3aabd528f3dd422eef366797a8f3cc3db268fe22a3be",
+      "content_sha256": "7eabf06ab6815a7f865f70f9470b57f428d245f7a46c4699f9d6fd1d58836b07",
+      "relative_path": "memes/refusal/003.gif",
+      "category": "refusal",
+      "caption": "祥子半睁着眼，伸出手指指向对方，神情冷淡，像在拒绝或警告。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "refusal",
+        "classic",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "ee2ac047aec12da38f2cfd3875c1c10e38b277432fb36e7b7345727b61618b2c": {
+      "entry_id": "ee2ac047aec12da38f2cfd3875c1c10e38b277432fb36e7b7345727b61618b2c",
+      "content_sha256": "24b78cf9021eb2b318dd91a4e94c7c9afe8a0e9e9ffeec4c1f996010cfbb6282",
+      "relative_path": "memes/affection/005.gif",
+      "category": "affection",
+      "caption": "祥子双眼闪着星星光芒，双手握在胸前，满脸期待和开心。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "affection",
+        "classic",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "a756b0651edfb4fe47ae955fc5acf9bf85413ebc4a0920b3b8518eba9d2d24a8": {
+      "entry_id": "a756b0651edfb4fe47ae955fc5acf9bf85413ebc4a0920b3b8518eba9d2d24a8",
+      "content_sha256": "cded220536f8fe965c258b3bbd9fafb417c15540f6f85fd03fb387fa3b3b7209",
+      "relative_path": "memes/money/005.gif",
+      "category": "money",
+      "caption": "祥子端着碗，闭眼享受地吃着东西。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "money",
+        "classic",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "c17eb87f8349f580ea9b6148f6be53f79dac78eadbcc7b84be25473b8c6126e8": {
+      "entry_id": "c17eb87f8349f580ea9b6148f6be53f79dac78eadbcc7b84be25473b8c6126e8",
+      "content_sha256": "a2ed7ff83b7109189615a7b43aae807aa7fed0f47f2cc50413e529e7cec60a9f",
+      "relative_path": "memes/chill/002.gif",
+      "category": "chill",
+      "caption": "祥子闭眼端着茶杯喝茶，一脸惬意。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "chill",
+        "classic",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "560053deea3ebdc23d57ccdbc991929a400a590bce5b73b4ae39bc3be2e14d0e": {
+      "entry_id": "560053deea3ebdc23d57ccdbc991929a400a590bce5b73b4ae39bc3be2e14d0e",
+      "content_sha256": "4ff89df72512154693679b025e1e371380b5c397c218b1ce0b0ee0f4f5de234f",
+      "relative_path": "memes/surprised/005.gif",
+      "category": "surprised",
+      "caption": "月之森校服祥子睁圆眼睛、微张着嘴，把手抵在嘴边，一副意外又吃惊的样子。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "surprised",
+        "classic",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "97c78cc6e1ff0f24e1f06eff5cf020eade88ceffaedc1ddf3b1be468e7d7f6fa": {
+      "entry_id": "97c78cc6e1ff0f24e1f06eff5cf020eade88ceffaedc1ddf3b1be468e7d7f6fa",
+      "content_sha256": "d73724ae03f454d0418cc48b4132946546c4ffcdeb34bb5d1cbb38e68dde98db",
+      "relative_path": "memes/panic/005.gif",
+      "category": "panic",
+      "caption": "祥子眼眶含泪、双手绞在一起，瘪着嘴快哭出来，十分委屈。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "panic",
+        "classic",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "799db37fe84dfd0a728b6b95b847bb553915c03293e85b545da7dbcf928bbbb6": {
+      "entry_id": "799db37fe84dfd0a728b6b95b847bb553915c03293e85b545da7dbcf928bbbb6",
+      "content_sha256": "1d0175243f917d8c637db715d0468a5279246d617b77adb5783332b7e23bfae7",
+      "relative_path": "memes/sad/007.gif",
+      "category": "sad",
+      "caption": "祥子闭眼微笑，双手在胸前害羞地绞着手指。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "sad",
+        "classic",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "3fff12d7424cae7a5d4575fc1314dc24d8f562755609df7cf7cab5982001f188": {
+      "entry_id": "3fff12d7424cae7a5d4575fc1314dc24d8f562755609df7cf7cab5982001f188",
+      "content_sha256": "a4855d4da8d9f7eba0c3ce793eacf5d6a75348413e316a8641ff988af161f22d",
+      "relative_path": "memes/surprised/006.gif",
+      "category": "surprised",
+      "caption": "祥子半眯着眼斜看一边，面无表情，像在无语。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "surprised",
+        "classic",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "34d631547cedd7730b0fd57ba668cbabd155f30577e0c516439c9ddf75c2405a": {
+      "entry_id": "34d631547cedd7730b0fd57ba668cbabd155f30577e0c516439c9ddf75c2405a",
+      "content_sha256": "7b35f2fd1baf6663cb8b12bdbf4b3d16ebd96c13d4ab73bf5d6671055b156969",
+      "relative_path": "memes/shy/002.gif",
+      "category": "shy",
+      "caption": "月之森校服祥子把墨镜推到头顶，露出闪亮的大眼睛，脸颊泛红，害羞又可爱。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "shy",
+        "classic",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "c6ffd2d7b5e62e51a60732d99794be1a3ab8394f5d1c06ec7fd66220a02b00e5": {
+      "entry_id": "c6ffd2d7b5e62e51a60732d99794be1a3ab8394f5d1c06ec7fd66220a02b00e5",
+      "content_sha256": "ea5e6403b58b1ad47143693d50f96535841130dad6acfb4a6735b8128eb2edd4",
+      "relative_path": "memes/angry/004.gif",
+      "category": "angry",
+      "caption": "紫角祥子眼眶泛泪、双拳紧握在胸前，强忍着委屈。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "angry",
+        "classic",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "733ede0cbadbe2cd1698eed06d76fe0c72c345228611fff6febd4945162588af": {
+      "entry_id": "733ede0cbadbe2cd1698eed06d76fe0c72c345228611fff6febd4945162588af",
+      "content_sha256": "a896397c34349165b517dd4aee9a9b7a56f0d7a93f04c4dcb3f993ac2c54f5d1",
+      "relative_path": "memes/refusal/004.gif",
+      "category": "refusal",
+      "caption": "祥子皱着眉举起手，身旁有红色叉号，表示拒绝、不行。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "refusal",
+        "classic",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "a5d8e1d571ffdeec8740b88ec16b0dbe8bc1914a4f64d97fe2545419680afbc9": {
+      "entry_id": "a5d8e1d571ffdeec8740b88ec16b0dbe8bc1914a4f64d97fe2545419680afbc9",
+      "content_sha256": "cd73487ab1a9659da41bb6c79c99c677051772bcab3eabe35ff3d8c5742ce058",
+      "relative_path": "memes/confused/008.gif",
+      "category": "confused",
+      "caption": "祥子站在写着数学公式的板前，半睁着眼，像在学习或在想题。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "confused",
+        "classic",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "e8c99ef4fa8d4567b77524fd6be09a1f4f01d7f6a82fa40b240a9773610afaf3": {
+      "entry_id": "e8c99ef4fa8d4567b77524fd6be09a1f4f01d7f6a82fa40b240a9773610afaf3",
+      "content_sha256": "4efaf7c54f13a0e13f9296c29df42239f3904ce99b08c2729425a8ef6364b2c3",
+      "relative_path": "memes/dazed/011.gif",
+      "category": "dazed",
+      "caption": "祥子半睁着眼，举着白色圆形物件，表情疑惑又嫌弃。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "dazed",
+        "classic",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "bb0795689a60a5d781299d9054754c10756f82280cd3b19f5d0970bd39309459": {
+      "entry_id": "bb0795689a60a5d781299d9054754c10756f82280cd3b19f5d0970bd39309459",
+      "content_sha256": "da2350073051c54453cbb66c051e92d3b64affa804493cd3a244f2d2320e15fe",
+      "relative_path": "memes/sad/008.gif",
+      "category": "sad",
+      "caption": "紫角祥子紧闭双眼、哭得满脸泪水，还抬手扶额，又委屈又崩溃。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "sad",
+        "classic",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "567a43f8d133e43ff28971fd68f146c64d1c6fbd18b4efa8e3e577e5b0badd94": {
+      "entry_id": "567a43f8d133e43ff28971fd68f146c64d1c6fbd18b4efa8e3e577e5b0badd94",
+      "content_sha256": "4c71e201f4852e9c48e389bbd5b629d1d6ffe9f9b445647dbfdb1cd6948c7264",
+      "relative_path": "memes/teasing/007.gif",
+      "category": "teasing",
+      "caption": "祥子眼睛闪着泪光，拿手帕擦着眼睛，委屈地快哭了。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "teasing",
+        "classic",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "966fbf94fcda40c4da882120f5fa2a2b5b42fca702cbae1a238d2cbbe8f90a77": {
+      "entry_id": "966fbf94fcda40c4da882120f5fa2a2b5b42fca702cbae1a238d2cbbe8f90a77",
+      "content_sha256": "2bdc9c61db3637f1d8d9b7da0b054f2ae3fbbdf5c33abaefdb9edbb01a35d20b",
+      "relative_path": "memes/happy/010.gif",
+      "category": "happy",
+      "caption": "祥子露出温柔平静的微笑，看起来心情很好。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "happy",
+        "classic",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "8418139a3e36b6f3fd697488f8ad7af690e13fdbd1fb3b3965652a12ce8b4967": {
+      "entry_id": "8418139a3e36b6f3fd697488f8ad7af690e13fdbd1fb3b3965652a12ce8b4967",
+      "content_sha256": "c1cb66c51df95256bb79df5f2468ecb7bdb49973a8969fbfb022d386b9cb5dc0",
+      "relative_path": "memes/affection/006.gif",
+      "category": "affection",
+      "caption": "祥子闭眼大笑，脸颊旁飘着粉色爱心，双手捧脸，满脸喜爱。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "affection",
+        "classic",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "693cb1341a71c799e4099fe45da55bce80d908706332a8aa415936c839917bb1": {
+      "entry_id": "693cb1341a71c799e4099fe45da55bce80d908706332a8aa415936c839917bb1",
+      "content_sha256": "f3ad2934e50e7ec0e59a63e1aaad3c72ecf1ff04b54cbc7ab00e3a728c308be3",
+      "relative_path": "memes/dazed/012.gif",
+      "category": "dazed",
+      "caption": "祥子闭眼抬手掩嘴，偷偷笑得很开心。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "dazed",
+        "classic",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "ce75efe92aa7334a04069c47d5bb4d9bf7e91fa0139d54ed9d5388516d43010b": {
+      "entry_id": "ce75efe92aa7334a04069c47d5bb4d9bf7e91fa0139d54ed9d5388516d43010b",
+      "content_sha256": "4966ecbeec652431ffa243acee23fb77eac995dcc3d9ec6b3c4f87c543b2b977",
+      "relative_path": "memes/shy/003.gif",
+      "category": "shy",
+      "caption": "祥子双手握在胸前，脸颊微红，眼神柔和，显得有些害羞。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "shy",
+        "classic",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "9ae1e7f7613129a577aa54e78dc93150c7c563e003cb8571570e6f5cdad1777e": {
+      "entry_id": "9ae1e7f7613129a577aa54e78dc93150c7c563e003cb8571570e6f5cdad1777e",
+      "content_sha256": "eab6ebe1f3bef89c9fa3977e9ce9d2acb264cccc67a501481de9aef5c709a486",
+      "relative_path": "memes/reply/003.gif",
+      "category": "reply",
+      "caption": "祥子抱着一包橙色零食，眼睛看向一边，像在偷吃。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "reply",
+        "classic",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "f46e424a461ea437c7041c26709d4eb914af6d2d4311a15490e85bca63952b3c": {
+      "entry_id": "f46e424a461ea437c7041c26709d4eb914af6d2d4311a15490e85bca63952b3c",
+      "content_sha256": "ffdbe41d156c3f647cbeec9d9cf03b27461e3db0a07f33eb85850b7efe28f863",
+      "relative_path": "memes/cool/006.gif",
+      "category": "cool",
+      "caption": "祥子拿着绿色杯子和白饭团，闭眼开心地吃喝。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "cool",
+        "classic",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "05cd138cb6307bd3ce2bde1aa5b41f4fbb8aa4f3d4197eb7b67924a95d35e7fb": {
+      "entry_id": "05cd138cb6307bd3ce2bde1aa5b41f4fbb8aa4f3d4197eb7b67924a95d35e7fb",
+      "content_sha256": "4d81ddef373f7aaeb488b836314b60f7992b755f9ed352b9134e197acba40499",
+      "relative_path": "memes/teasing/008.gif",
+      "category": "teasing",
+      "caption": "祥子原本睁眼微笑，随后脸色暗下来、满头冷汗，像是突然慌了。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "teasing",
+        "classic",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "cff7dab31e503ab147ae87dbd23367bb59015f2531dbefb5e8cb71526eb185d8": {
+      "entry_id": "cff7dab31e503ab147ae87dbd23367bb59015f2531dbefb5e8cb71526eb185d8",
+      "content_sha256": "ad867aef553629ff22c9148c89a7537eab456d483b4a1a97068cc0f51695b586",
+      "relative_path": "memes/reply/004.gif",
+      "category": "reply",
+      "caption": "祥子捧着一碗食物，闭眼满足地吃着。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "reply",
+        "classic",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "50dcee3447e08cca5fe83c15511b3268b05c8ee7de4a75a6955d7f9ac169df82": {
+      "entry_id": "50dcee3447e08cca5fe83c15511b3268b05c8ee7de4a75a6955d7f9ac169df82",
+      "content_sha256": "1be1af5d83deda21af43835e9049ee750574d2b51908c1e24dcb2d6e5133490a",
+      "relative_path": "memes/happy/011.gif",
+      "category": "happy",
+      "caption": "祥子笑着竖起食指，周围有闪光，像想到了好主意。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "happy",
+        "classic",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "80d675a5c3bfafca596d0ea79084071f2ac3cc28bbe8990b34769a2a0cb41f54": {
+      "entry_id": "80d675a5c3bfafca596d0ea79084071f2ac3cc28bbe8990b34769a2a0cb41f54",
+      "content_sha256": "b28672ff64f81c6ad2d439d93eccdab45c9731066db47ab10a5f8a0dac77b5e3",
+      "relative_path": "memes/happy/012.gif",
+      "category": "happy",
+      "caption": "祥子睁大眼睛微笑，张开双手向人展示。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "happy",
+        "classic",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "6930b8af0ce669962b4598e2be69b634b599d92b58825dff3cd68ac244f28cd9": {
+      "entry_id": "6930b8af0ce669962b4598e2be69b634b599d92b58825dff3cd68ac244f28cd9",
+      "content_sha256": "88b59ad052f879bd380cc0fad7f2b67e4162a7dd00a2dde3c13ffc541df0b12d",
+      "relative_path": "memes/peek/002.gif",
+      "category": "peek",
+      "caption": "祥子从灰色帘子后探出半张脸，脸颊泛红，害羞地偷看。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "peek",
+        "classic",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "7d3270a3c57fbb0374b2f2f2ce86af13745d3a4601eb925788eaa6cf78ded995": {
+      "entry_id": "7d3270a3c57fbb0374b2f2f2ce86af13745d3a4601eb925788eaa6cf78ded995",
+      "content_sha256": "54c01f1d624cce4bcf3d28fa6c80c15d24b2ba9f9f8bcd86ff8ab76d0149c3ee",
+      "relative_path": "memes/dazed/013.gif",
+      "category": "dazed",
+      "caption": "祥子站在黑暗背景中，眼下一片青黑，头顶省略号，困倦又无语。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "dazed",
+        "classic",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "6a98003b4d38e69c9e4800fb2827b9a9c4b7602742c296b618dbbe5b26325c28": {
+      "entry_id": "6a98003b4d38e69c9e4800fb2827b9a9c4b7602742c296b618dbbe5b26325c28",
+      "content_sha256": "535f8b4be6a6da37b57b193133abbed67160d73167941537546d6e606ce26cfb",
+      "relative_path": "memes/sad/009.gif",
+      "category": "sad",
+      "caption": "祥子趴在写着“求收养”的纸牌后，眼泪汪汪地请求收留。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "sad",
+        "classic",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "e9b080604efae105e007a79e2fcd44a78a717360bbb9f6f54689a232007d96ef": {
+      "entry_id": "e9b080604efae105e007a79e2fcd44a78a717360bbb9f6f54689a232007d96ef",
+      "content_sha256": "d2d58750d70d8a67e472a057a7a00d06f072c3e954026558064c9489a44180c4",
+      "relative_path": "memes/cheer/008.gif",
+      "category": "cheer",
+      "caption": "祥子额头贴着创可贴，闭眼微笑，随后竖起手指表示自己没事。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "cheer",
+        "classic",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "f535302082b904c725156ec1260361aca904f00a9b0de62d86045e6c76228a8d": {
+      "entry_id": "f535302082b904c725156ec1260361aca904f00a9b0de62d86045e6c76228a8d",
+      "content_sha256": "330b57bc7ec3504282dee0d5b2a30d8f4478fbd36ea18c277c2009bff7ae717a",
+      "relative_path": "memes/cool/007.gif",
+      "category": "cool",
+      "caption": "祥子睁着大眼睛，微笑着抬手挥动，向人打招呼。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "cool",
+        "classic",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "340aeb04d5f3a8b6c7faf264519a4f011ba0c3859be706aee5c649eaf432bd03": {
+      "entry_id": "340aeb04d5f3a8b6c7faf264519a4f011ba0c3859be706aee5c649eaf432bd03",
+      "content_sha256": "282ac674b3fe4574e785866c38045fc1fcd1ca3e0289e5b58437637228f566e2",
+      "relative_path": "memes/panic/006.gif",
+      "category": "panic",
+      "caption": "祥子双眼亮晶晶、张嘴开心地笑着。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "panic",
+        "classic",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "bd2fb4bc48e837b57a837a914393783a82ce2bd4109938315b4ba86cdf046ffe": {
+      "entry_id": "bd2fb4bc48e837b57a837a914393783a82ce2bd4109938315b4ba86cdf046ffe",
+      "content_sha256": "09ecaf4f4ab8ec3eea43e02c6abe261ad8205a485c6e08882cffb1ffbe9ff075",
+      "relative_path": "memes/happy/013.gif",
+      "category": "happy",
+      "caption": "祥子戴着一副大大的黑框眼镜，露出开心的笑容。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "happy",
+        "classic",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "16bdfa899f4c733c256c5fd05529b839e218fed6e9d56626bb9cceb2aecdc305": {
+      "entry_id": "16bdfa899f4c733c256c5fd05529b839e218fed6e9d56626bb9cceb2aecdc305",
+      "content_sha256": "3b0fa63beaea1e7bfb0c3246c53a0f54feba6c677647a3d86fe2abfa46911817",
+      "relative_path": "memes/angry/005.gif",
+      "category": "angry",
+      "caption": "月之森校服祥子气得挥舞黑手套、攥着拳头，一副恼火要打人的样子。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "angry",
+        "classic",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "d2b5973c201cc398bd99518bb49d14f953a7f095346c7391ff1eb8e8c1b0388d": {
+      "entry_id": "d2b5973c201cc398bd99518bb49d14f953a7f095346c7391ff1eb8e8c1b0388d",
+      "content_sha256": "360f4c7ed702b28750bcfc40e9bed5f731771ff4a18bebd3c4a252eb6f9c520b",
+      "relative_path": "memes/panic/007.gif",
+      "category": "panic",
+      "caption": "祥子皱着眉头、眼神游移，双手放在身前，一脸担忧难过。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "panic",
+        "classic",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "17928c337570a12fe18b825da35fa5773aad7e7c64ef640ac9d566f8643b2fc5": {
+      "entry_id": "17928c337570a12fe18b825da35fa5773aad7e7c64ef640ac9d566f8643b2fc5",
+      "content_sha256": "9a2a88c9ab7ef9831e1adfd6fbb4f106ca593739d1d9bf5a30ec2c25ee73b7a5",
+      "relative_path": "memes/happy/014.gif",
+      "category": "happy",
+      "caption": "月之森校服祥子闭着眼睛，露出温柔满足的微笑。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "happy",
+        "classic",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "20f04ae146c1809606d308f92b55b4f4b26fc118626a48419c555a238a873678": {
+      "entry_id": "20f04ae146c1809606d308f92b55b4f4b26fc118626a48419c555a238a873678",
+      "content_sha256": "b1ed19a6f158182aadffa644e1fc478cca5db79653120af7d7c11d3952362a29",
+      "relative_path": "memes/happy/015.gif",
+      "category": "happy",
+      "caption": "祥子脸颊微红，睁眼微笑着，神情温暖又开心。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "happy",
+        "classic",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "76534b2d79312941451072a2b430433ae37f5e99ac59c764b9625f3b972664e9": {
+      "entry_id": "76534b2d79312941451072a2b430433ae37f5e99ac59c764b9625f3b972664e9",
+      "content_sha256": "f2ce0b764c96d97f6b6f579ea124e65bae6a66c562124c05cece6dc3df60d93f",
+      "relative_path": "memes/dazed/014.gif",
+      "category": "dazed",
+      "caption": "祥子睁着圆圆的眼睛、嘴巴微张，呆呆地愣在原地。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "dazed",
+        "classic",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "7f1a66dd6f61f06619175eea787c84d058e85b5a2034e75913453752318062aa": {
+      "entry_id": "7f1a66dd6f61f06619175eea787c84d058e85b5a2034e75913453752318062aa",
+      "content_sha256": "1b75d88e6bacd808e0c8960c25808f69225e6bc1aefc247f8ecf7d3c8f646bce",
+      "relative_path": "memes/sad/010.gif",
+      "category": "sad",
+      "caption": "祥子紧闭双眼大哭，泪水从脸颊滑落，十分委屈。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "sad",
+        "classic",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "ea9758e1adc1b00855678bc76b2e2aea90de135df91072aed84277094a570635": {
+      "entry_id": "ea9758e1adc1b00855678bc76b2e2aea90de135df91072aed84277094a570635",
+      "content_sha256": "c6ff8ef63e41a2b5f5b99296a9c5c3dd8e8813cc0ddd6ffc98c160a6a431b093",
+      "relative_path": "memes/sad/011.gif",
+      "category": "sad",
+      "caption": "祥子眼眶含泪，手里拿着手帕，难过地抽泣。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "sad",
+        "classic",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "32ff37bc201ee2c8115574d0ddb9cb73923e5656b6afda068e50f376f682a940": {
+      "entry_id": "32ff37bc201ee2c8115574d0ddb9cb73923e5656b6afda068e50f376f682a940",
+      "content_sha256": "35231218ed84fc18e42cf4767b1609527740b7a4fcc4fe768ac6900c7ed1f144",
+      "relative_path": "memes/surprised/007.gif",
+      "category": "surprised",
+      "caption": "祥子睁大眼睛、张圆嘴巴，脸颊泛红，一脸惊讶。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "surprised",
+        "classic",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "f0dda30df611a1a65d6f397e7eff7894e3d476406ac06a77fed2bacd05713284": {
+      "entry_id": "f0dda30df611a1a65d6f397e7eff7894e3d476406ac06a77fed2bacd05713284",
+      "content_sha256": "bbaaca9b53bc2dcc18120a10128f2c386723f9eeb47301cb749b0c8f950d5c44",
+      "relative_path": "memes/shy/004.gif",
+      "category": "shy",
+      "caption": "祥子闭眼用手帕捂住半张脸，脸颊泛红，害羞又不好意思。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "shy",
+        "classic",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "211b49585e14a369560f9a0bd1ecbab8238b5dad5a48a2fada27c936738efb93": {
+      "entry_id": "211b49585e14a369560f9a0bd1ecbab8238b5dad5a48a2fada27c936738efb93",
+      "content_sha256": "9ae3f8b3eb8edfca10658cff30ba22b671318b3986df2f8f507166607545db93",
+      "relative_path": "memes/surprised/008.gif",
+      "category": "surprised",
+      "caption": "祥子头顶冒出感叹号，闭眼抬手，像突然想起或发现了什么。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "surprised",
+        "classic",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "63a97107c84caacb90938ceaf5e15d9f65eccdb75c05cfa072b05e5fecc9d717": {
+      "entry_id": "63a97107c84caacb90938ceaf5e15d9f65eccdb75c05cfa072b05e5fecc9d717",
+      "content_sha256": "75554b04b6319d2c3f1880cc1c9201210f4db3d41947d315204734a71fc39035",
+      "relative_path": "memes/cool/008.gif",
+      "category": "cool",
+      "caption": "祥子抱着白色圆形仪器，睁大眼睛，表情有些呆住。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "cool",
+        "classic",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "c44a175a35b6012b0d69f15efbe01d5c199b2ad9dfac0cfa1b58852c55beac30": {
+      "entry_id": "c44a175a35b6012b0d69f15efbe01d5c199b2ad9dfac0cfa1b58852c55beac30",
+      "content_sha256": "80399609131121a051beea1abb146d6e2a81af4303acd505d57ccfe33ed0d22c",
+      "relative_path": "memes/angry/006.gif",
+      "category": "angry",
+      "caption": "祥子半睁着眼，随即头上冒出黄色闪电、咬牙皱眉，显得十分烦躁。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "angry",
+        "classic",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "93c175e04146caa3297b5d0e3c13401bfd0d1e536350352a8b7513538ad866fa": {
+      "entry_id": "93c175e04146caa3297b5d0e3c13401bfd0d1e536350352a8b7513538ad866fa",
+      "content_sha256": "523dfc47c33122d59f4d095df903f2e12c0208b335981810d75ca25f46d85f21",
+      "relative_path": "memes/panic/008.gif",
+      "category": "panic",
+      "caption": "祥子紧闭双眼、张大嘴巴大声喊叫，气得炸毛。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "panic",
+        "classic",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "c1062bac7a987b324ccfd20da148bd856741ca770eb2586e58c82c8b5454e03f": {
+      "entry_id": "c1062bac7a987b324ccfd20da148bd856741ca770eb2586e58c82c8b5454e03f",
+      "content_sha256": "624a0f17ba620e7eee620a158e0c20d7a00071ce61c6798b1b150a2183ccd29f",
+      "relative_path": "memes/panic/009.gif",
+      "category": "panic",
+      "caption": "祥子双眼睁得发白，张大嘴惊叫，完全被吓到了。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "panic",
+        "classic",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "184a4542ffa7fec644589650b02498676dc9e009ac90126e172436ab476daca6": {
+      "entry_id": "184a4542ffa7fec644589650b02498676dc9e009ac90126e172436ab476daca6",
+      "content_sha256": "28c3023b947a139c6749fb247aa0c5c93c0895bcf6a9dd41fc464dbaa0885b05",
+      "relative_path": "memes/sad/012.gif",
+      "category": "sad",
+      "caption": "月之森校服祥子被小东西砸到脑袋，闭眼皱脸、委屈得快哭了。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "sad",
+        "classic",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "9a8436c112c99ca89c31af4f4c91ed7dcf09a5a05aca656c043bae67436d0bd4": {
+      "entry_id": "9a8436c112c99ca89c31af4f4c91ed7dcf09a5a05aca656c043bae67436d0bd4",
+      "content_sha256": "1c5a330463cac0973b9925fd5f8c0ae3f8dbfb7936c1e6d3c949052fcb2acd34",
+      "relative_path": "memes/teasing/009.gif",
+      "category": "teasing",
+      "caption": "祥子眨着一只眼，竖起手指，露出俏皮的笑容。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "teasing",
+        "classic",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "be760c71f5c40b663cd04c4128a1a8305c57099a7cdb98e65836a408d347d92c": {
+      "entry_id": "be760c71f5c40b663cd04c4128a1a8305c57099a7cdb98e65836a408d347d92c",
+      "content_sha256": "7d34684e89f749adefec5a0f648d3aeb6e1f26495151ca58f1d3ba824fb702e6",
+      "relative_path": "memes/chill/003.gif",
+      "category": "chill",
+      "caption": "祥子闭眼端着茶杯，悠闲地喝茶。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "chill",
+        "customer_service",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "4b91a3dcf24417e233b28ab2a65e775111f0ac3bc7ac82d2d4df0d34c5836696": {
+      "entry_id": "4b91a3dcf24417e233b28ab2a65e775111f0ac3bc7ac82d2d4df0d34c5836696",
+      "content_sha256": "288d6e2e5db561bee7e7f88746374662b5115ce407bfced2b1b331ec6e1a3c2b",
+      "relative_path": "memes/panic/010.gif",
+      "category": "panic",
+      "caption": "祥子眼含泪光、双手紧握在胸前，委屈地瘪着嘴。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "panic",
+        "customer_service",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "13de13eed1c0fb4f476de6f389794716f4d604effe858593e1626c516dd8fa68": {
+      "entry_id": "13de13eed1c0fb4f476de6f389794716f4d604effe858593e1626c516dd8fa68",
+      "content_sha256": "fb4325be409130008e3de299d19be6ac05aad925da83920d9703c3bd9c6e03a4",
+      "relative_path": "memes/affection/007.gif",
+      "category": "affection",
+      "caption": "祥子双眼闪着亮光，张嘴灿烂地笑着，非常开心。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "affection",
+        "customer_service",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "e588f3183bd0487b943aa515d35f0dc5e1f7c9c893397bad8ece2f9325fe394b": {
+      "entry_id": "e588f3183bd0487b943aa515d35f0dc5e1f7c9c893397bad8ece2f9325fe394b",
+      "content_sha256": "970825f94671bdd8066252baf96e00d46d8e47c5b891836c9d73b3cb49d3b833",
+      "relative_path": "memes/panic/011.gif",
+      "category": "panic",
+      "caption": "祥子紧闭双眼、皱着脸，水滴飞溅，像在慌张地哭泣。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "panic",
+        "customer_service",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "27c798aa5d3d8baf6b44bb9b848bc17edacd2c715f33f287cfaf80431274cd59": {
+      "entry_id": "27c798aa5d3d8baf6b44bb9b848bc17edacd2c715f33f287cfaf80431274cd59",
+      "content_sha256": "677a2051513ad6153054e02d43ee21c9f52b91d711739e2409381028cf9740c9",
+      "relative_path": "memes/refusal/005.gif",
+      "category": "refusal",
+      "caption": "祥子半眯着眼，伸手指向前方，表情严厉地制止。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "refusal",
+        "customer_service",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "3b2125f8c1a2839d09dceb30805d5573b403354e591bc3ad2a4476449c5f0201": {
+      "entry_id": "3b2125f8c1a2839d09dceb30805d5573b403354e591bc3ad2a4476449c5f0201",
+      "content_sha256": "1f15069d78893aaca9ed6b3dc85d342417112c29d68c8d31fb1d87e588259a9e",
+      "relative_path": "memes/sad/013.gif",
+      "category": "sad",
+      "caption": "祥子半睁着眼，面无表情，一副无语又无奈的样子。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "sad",
+        "customer_service",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "f8951d4e915829d09667967d5dac10d3db2e536b8fcfc414fd9193df080a7467": {
+      "entry_id": "f8951d4e915829d09667967d5dac10d3db2e536b8fcfc414fd9193df080a7467",
+      "content_sha256": "4388c7bebddcd574c6043e32c751e2d44f66d7a36acac4566a0aa9d7cf76c273",
+      "relative_path": "memes/surprised/009.gif",
+      "category": "surprised",
+      "caption": "祥子垂着眼皮，微张着嘴，神情茫然。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "surprised",
+        "customer_service",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "66376961de554b9e20b9856a41242404c5b5f2967ab265c6eb677a613e76eca8": {
+      "entry_id": "66376961de554b9e20b9856a41242404c5b5f2967ab265c6eb677a613e76eca8",
+      "content_sha256": "1a46d38a596f66ea3e71540491a5133c2984c619ca9983c6944f3c16b796018d",
+      "relative_path": "memes/cheer/009.gif",
+      "category": "cheer",
+      "caption": "祥子笑着竖起大拇指，周围闪光，爽快地表示赞同。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "cheer",
+        "customer_service",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "eeaa8b1c574fa7d29be0bf6f1d5bc3d229a707846f14149ff84a7def15ceb091": {
+      "entry_id": "eeaa8b1c574fa7d29be0bf6f1d5bc3d229a707846f14149ff84a7def15ceb091",
+      "content_sha256": "526d5bcb2d9480a838b5aff0f266f02c9012df4a10aa43b8118c464828c5d7ff",
+      "relative_path": "memes/angry/007.gif",
+      "category": "angry",
+      "caption": "祥子脸色发黑，头上冒出红色怒气符号，抿着嘴十分生气。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "angry",
+        "customer_service",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "0ff5f9cd53dddef31d42133d3a7de21515627b20ee7e006815a2049c27bd6786": {
+      "entry_id": "0ff5f9cd53dddef31d42133d3a7de21515627b20ee7e006815a2049c27bd6786",
+      "content_sha256": "dd6b66392581b2ca776e973faaf3c843ea9f2461552ff28586399caded174140",
+      "relative_path": "memes/confused/009.gif",
+      "category": "confused",
+      "caption": "祥子头顶橙色问号，闭眼笑着，一脸不解。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "confused",
+        "customer_service",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "9a6161e3c89f0ef870d7f426a72220d5bbbb666536f2d0fea49a41eec667d63c": {
+      "entry_id": "9a6161e3c89f0ef870d7f426a72220d5bbbb666536f2d0fea49a41eec667d63c",
+      "content_sha256": "381d386b1a0b7f83e66704c8e188868d61a2d1eb266c637ff603ce36d4601696",
+      "relative_path": "memes/confused/010.gif",
+      "category": "confused",
+      "caption": "祥子手指托着下巴，抬眼看，像在认真思考。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "confused",
+        "customer_service",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "230cdd5b722622c74e3e4d56bcef147d78fa1592c04913b773d0695a32b6fa82": {
+      "entry_id": "230cdd5b722622c74e3e4d56bcef147d78fa1592c04913b773d0695a32b6fa82",
+      "content_sha256": "7acbbfa93f97b587f67bba7d224465952bb4ce16d0a5335ce792c87ac51759ca",
+      "relative_path": "memes/surprised/010.gif",
+      "category": "surprised",
+      "caption": "祥子双手合在嘴边，眼睛闪亮泛红，害羞又期待。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "surprised",
+        "customer_service",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "8aa71214946fc9f05d48033893b31ec56d6984660896b6ee06e2b3c5522f77af": {
+      "entry_id": "8aa71214946fc9f05d48033893b31ec56d6984660896b6ee06e2b3c5522f77af",
+      "content_sha256": "51dec47227b81d7d6dbbd140b892abe5b853a3ac2104037b9ec8324c1159b0c2",
+      "relative_path": "memes/happy/016.gif",
+      "category": "happy",
+      "caption": "祥子睁大圆圆的眼睛，微张着嘴，一脸惊讶。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "happy",
+        "customer_service",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "cbf67c8787c3d6fc4fa1c07184d23ffc18b841264589e6141804245d82841550": {
+      "entry_id": "cbf67c8787c3d6fc4fa1c07184d23ffc18b841264589e6141804245d82841550",
+      "content_sha256": "71ae3f7f26170adfc5d6570a8a77d19982cd213d5fb072645dbbcf358d553e85",
+      "relative_path": "memes/dazed/015.gif",
+      "category": "dazed",
+      "caption": "祥子歪头眨着一只眼，露出甜甜的笑容。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "dazed",
+        "customer_service",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "00378d3432ed3dc9765cfb82327aba1e9fc799ae6497560fa6054e6aab86140d": {
+      "entry_id": "00378d3432ed3dc9765cfb82327aba1e9fc799ae6497560fa6054e6aab86140d",
+      "content_sha256": "f4c7a3897d1de6dde6f3f85581a2af9f6b68e5ca596037798fdae0f94aeb6aa4",
+      "relative_path": "memes/teasing/010.gif",
+      "category": "teasing",
+      "caption": "祥子坐在电脑前工作，神情专注。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "teasing",
+        "customer_service",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "89aa1242e9d9aba12de26e170923552c1b6b14f7e4f55e6f8d7c2d2c49c8dca6": {
+      "entry_id": "89aa1242e9d9aba12de26e170923552c1b6b14f7e4f55e6f8d7c2d2c49c8dca6",
+      "content_sha256": "d000846fa107643e6779139438a84bc78fd5abe0f304348e09faa48cf8ffee2e",
+      "relative_path": "memes/cheer/010.gif",
+      "category": "cheer",
+      "caption": "祥子笑着举起红色“100”满分牌。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "cheer",
+        "customer_service",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "dcedfc78a91be61e8383d1eaf7c44eb0770248a6fc068a9e8226e8e70f68490a": {
+      "entry_id": "dcedfc78a91be61e8383d1eaf7c44eb0770248a6fc068a9e8226e8e70f68490a",
+      "content_sha256": "6790a693e36b9f591f08f9a39d52923b0cedc0dc3d654915ab5e7ee6f5dd4144",
+      "relative_path": "memes/surprised/011.gif",
+      "category": "surprised",
+      "caption": "祥子双眼瞪圆、脸色发白，嘴巴微张，吓呆了。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "surprised",
+        "customer_service",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "2cde39b03c21ccd8f8f41e332b122c8b898c68682fea41ea6236b22cda8d69ef": {
+      "entry_id": "2cde39b03c21ccd8f8f41e332b122c8b898c68682fea41ea6236b22cda8d69ef",
+      "content_sha256": "ad6df1d0aba2c72be4654991131b488fa2de8bee5eef8e93932ec897a760fb87",
+      "relative_path": "memes/happy/017.gif",
+      "category": "happy",
+      "caption": "客服耳麦造型的祥子闭眼微笑，双手在前，显得温柔满足。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "happy",
+        "customer_service",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "f2e3e9d23a5f6b16bb563f9d9c32cb7da166e8173dd9791d3185589438bea70d": {
+      "entry_id": "f2e3e9d23a5f6b16bb563f9d9c32cb7da166e8173dd9791d3185589438bea70d",
+      "content_sha256": "44e3f2a60011f5967910ae515940340d4507b3cfda29337be2f53e66527dedd4",
+      "relative_path": "memes/affection/008.gif",
+      "category": "affection",
+      "caption": "祥子双眼变成粉色爱心，脸颊泛红，开心地笑着。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "affection",
+        "customer_service",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "8d12f481d0403d246245d84d07a5bff738f56b253c41f0b38a6e3b06ca3cc73b": {
+      "entry_id": "8d12f481d0403d246245d84d07a5bff738f56b253c41f0b38a6e3b06ca3cc73b",
+      "content_sha256": "68cab3e95f3b269ebc055367d9867c9de7d0a462bea70ecd46061e5221e220a6",
+      "relative_path": "memes/happy/018.gif",
+      "category": "happy",
+      "caption": "紫角祥子指了指旁边，随后粉发双马尾角色开心地张嘴笑，气氛欢快。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "happy",
+        "endfield",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "966e33276d9dcc60031a18b441b8aaf282960ab359652beb350b2f790bf4e908": {
+      "entry_id": "966e33276d9dcc60031a18b441b8aaf282960ab359652beb350b2f790bf4e908",
+      "content_sha256": "fd7b289fab49adafbcf43630337042a8861e687d65ecc4dfee7abd7e625f1d11",
+      "relative_path": "memes/happy/019.gif",
+      "category": "happy",
+      "caption": "戴耳麦的紫角祥子闭眼笑着举起手，像在开心应答。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "happy",
+        "endfield",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "f6853dd33110af7811a54194c114d774e31d07bea9eeab01a57129e8dd4fee52": {
+      "entry_id": "f6853dd33110af7811a54194c114d774e31d07bea9eeab01a57129e8dd4fee52",
+      "content_sha256": "4bf3e7c7f57091133778c7b5368a2246ea18fba2c711ada050763d249a0932ae",
+      "relative_path": "memes/teasing/011.gif",
+      "category": "teasing",
+      "caption": "紫角祥子半眯着眼，嘴角上扬露出狡黠的坏笑。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "teasing",
+        "endfield",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "60b293b5ee1edd0f4801f8c27cc7d09e54b0f849d29ba6dc5333c2a762d8d3f5": {
+      "entry_id": "60b293b5ee1edd0f4801f8c27cc7d09e54b0f849d29ba6dc5333c2a762d8d3f5",
+      "content_sha256": "5a6ee951403dc53b56d8a776876994f33cd8d7fee01fcba223820736996eaca3",
+      "relative_path": "memes/surprised/012.gif",
+      "category": "surprised",
+      "caption": "祥子瞪大双眼张嘴惊讶，身后红色箭头向上。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "surprised",
+        "endfield",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "a4c2b559a1e8d114b765e7ae9423c3a2b12371f674761662ae968b9143ac47ea": {
+      "entry_id": "a4c2b559a1e8d114b765e7ae9423c3a2b12371f674761662ae968b9143ac47ea",
+      "content_sha256": "e5b7fe588dc5fb294682ad877575f1fe73c6a85bc844c0b95ba15da23f96f089",
+      "relative_path": "memes/happy/020.gif",
+      "category": "happy",
+      "caption": "紫角祥子闭眼时被一条橙色鱼拍在脸上，猛地睁眼，十分惊讶。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "happy",
+        "endfield",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "ef9a8dddc88d11da7aa0446245b5c537b4a550f6c8a97769cc31df51e3ad905f": {
+      "entry_id": "ef9a8dddc88d11da7aa0446245b5c537b4a550f6c8a97769cc31df51e3ad905f",
+      "content_sha256": "38d4c62b439c44db37eb5da6a22d6414b43a353a00918345e1104f8b3e5988ca",
+      "relative_path": "memes/surprised/013.gif",
+      "category": "surprised",
+      "caption": "祥子睁着圆眼睛、微张着嘴，呆呆地有些吃惊。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "surprised",
+        "endfield",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "7dbbfcf2a3b32b350db56149a5d47f6d62358bbbf3cef20e46596d37e12d0877": {
+      "entry_id": "7dbbfcf2a3b32b350db56149a5d47f6d62358bbbf3cef20e46596d37e12d0877",
+      "content_sha256": "263db09b19d804cfc53802c5759d5bcc279bd0c0cf1f4d7d29409c927177a650",
+      "relative_path": "memes/dazed/016.gif",
+      "category": "dazed",
+      "caption": "暗色画面中灰白配色的角色低头站着，气氛低沉。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "dazed",
+        "endfield",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "51fb5fb506963f41142e337987db42511e2634da936d91c4f7c62cfae653ea6d": {
+      "entry_id": "51fb5fb506963f41142e337987db42511e2634da936d91c4f7c62cfae653ea6d",
+      "content_sha256": "7618b2092b25b63bbb423e74b0f252a654f6f64cfb3bf586b3fc6e23128a1424",
+      "relative_path": "memes/fun/005.gif",
+      "category": "fun",
+      "caption": "紫角祥子睁大眼睛开心地笑着，头上的角像猫耳一样显眼。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "fun",
+        "endfield",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "dae1d273fdcf59bab43ec25a5232a1dceef20e15a02777dffef339351180f2d6": {
+      "entry_id": "dae1d273fdcf59bab43ec25a5232a1dceef20e15a02777dffef339351180f2d6",
+      "content_sha256": "8d464904004f24dadf9a90a3b20af96e57ab78c4d9d7695d0c8f3d968635bbe5",
+      "relative_path": "memes/happy/021.gif",
+      "category": "happy",
+      "caption": "祥子抱着一块写着字的大饼干，闭眼开心地笑。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "happy",
+        "endfield",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "dee94756e016723e51aa3bcc0483d18bd14626acb06b27c0845af0e8cf2e7446": {
+      "entry_id": "dee94756e016723e51aa3bcc0483d18bd14626acb06b27c0845af0e8cf2e7446",
+      "content_sha256": "8c0f519e898a13e8467f62c320fdd74096195f2179d5a319fad782a7f5925dcf",
+      "relative_path": "memes/teasing/012.gif",
+      "category": "teasing",
+      "caption": "黑色剪影般的角色露出半眯的白色眼睛和坏笑。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "teasing",
+        "endfield",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "ca92a995b167afb37557f6e50a2f74c85831f55e12b966afb2e9426c6c416a2f": {
+      "entry_id": "ca92a995b167afb37557f6e50a2f74c85831f55e12b966afb2e9426c6c416a2f",
+      "content_sha256": "96db05eb45c2a6e3a782bc5b9f7d87beb4d41332a3b50a95f0d09a5d8f5c617e",
+      "relative_path": "memes/cool/009.gif",
+      "category": "cool",
+      "caption": "祥子戴着墨镜，抬手摆酷，一脸自信得意。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "cool",
+        "endfield",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "5337a22636658550288e0d35df58897fe9af469d8f44a327c85705f16102f3b5": {
+      "entry_id": "5337a22636658550288e0d35df58897fe9af469d8f44a327c85705f16102f3b5",
+      "content_sha256": "a7876170da6c079a6b17c29d94bfb85be64fc96d179269931c157dce3849d4d7",
+      "relative_path": "memes/affection/009.gif",
+      "category": "affection",
+      "caption": "祥子面前浮现蓝色蓝图，睁大眼睛张嘴，一脸惊讶。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "affection",
+        "endfield",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "9e3129ee3fefdeb965c73129ec121d9293229d01df776b21acf2bb8bd687f85c": {
+      "entry_id": "9e3129ee3fefdeb965c73129ec121d9293229d01df776b21acf2bb8bd687f85c",
+      "content_sha256": "fb23b9ab769be4d7c6a66fb57e0c7fdae560c2f829bf7d2fea557c34699f260f",
+      "relative_path": "memes/panic/012.gif",
+      "category": "panic",
+      "caption": "头顶显示游戏距离数据“78.9 / 180.0 m”的祥子面无表情地看前方。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "panic",
+        "endfield",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "659ac1d26bd9beb591b418745865635aea8190aa811ba6edd7ff8c32aee78c7f": {
+      "entry_id": "659ac1d26bd9beb591b418745865635aea8190aa811ba6edd7ff8c32aee78c7f",
+      "content_sha256": "de2ed59862e2d6b1015e2296ea27dca7e4535c19d3b009cc70e4373e79b547ae",
+      "relative_path": "memes/refusal/006.gif",
+      "category": "refusal",
+      "caption": "祥子闭眼皱眉、鼓起腮帮子，一脸不耐烦地拒绝。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "refusal",
+        "endfield",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "1713e56e17363770a87b9827824ca37fdb5586a9abe593345868f025ce9e84a2": {
+      "entry_id": "1713e56e17363770a87b9827824ca37fdb5586a9abe593345868f025ce9e84a2",
+      "content_sha256": "6df812279fde8c7c362af4628a6aabcaf642117ef5ff1eaa86254206e6fcc10a",
+      "relative_path": "memes/fun/006.gif",
+      "category": "fun",
+      "caption": "祥子戴着耳机、拿着游戏手柄，眼睛发亮，像在玩游戏。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "fun",
+        "endfield",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "9568ca427fd665a9bc92b2153dbccbca9f53ce6d5732f86d677c2638b1d225f0": {
+      "entry_id": "9568ca427fd665a9bc92b2153dbccbca9f53ce6d5732f86d677c2638b1d225f0",
+      "content_sha256": "a6d4e783b6a9894d6378781dd23ec2373132a3d7c2c7156589f9ddbf64636b05",
+      "relative_path": "memes/fun/007.gif",
+      "category": "fun",
+      "caption": "紫角祥子闭眼微笑，神情温柔满足。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "fun",
+        "endfield",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "228c9a47b859c549ee1b1b13f2ddb478d9798131ff39f930071a3fdcccad0b3e": {
+      "entry_id": "228c9a47b859c549ee1b1b13f2ddb478d9798131ff39f930071a3fdcccad0b3e",
+      "content_sha256": "2adec48148f14430e5d9d4e13a38139b06ba108a268e93ec6087741de37b2d0d",
+      "relative_path": "memes/money/006.gif",
+      "category": "money",
+      "caption": "粉色双马尾角色闭着眼，把粉色钞票举在脸边，一副有钱很满足的样子。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "money",
+        "jirai",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "ba20e485b9c38ef3f742c08424459688b77c9ef391f03e7aefa812fedc162ce2": {
+      "entry_id": "ba20e485b9c38ef3f742c08424459688b77c9ef391f03e7aefa812fedc162ce2",
+      "content_sha256": "3b924180ec05c5e686cc6193894e47627728acea4cf3277eefcedc2dd3c5ab10",
+      "relative_path": "memes/cheer/011.gif",
+      "category": "cheer",
+      "caption": "祥子闭眼双手合十，眼泪汪汪，像在哀求或道歉。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "cheer",
+        "jirai",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "37ba213f3320235848d3d30ebadf22f63686b9c00d2abfd6fde1e2acf042dda2": {
+      "entry_id": "37ba213f3320235848d3d30ebadf22f63686b9c00d2abfd6fde1e2acf042dda2",
+      "content_sha256": "895205021b448f7e901baf1081c953fd3a95bc3fec3630e947488b92092ab612",
+      "relative_path": "memes/affection/010.gif",
+      "category": "affection",
+      "caption": "紫色双马尾角色双手捧脸、脸颊泛红，眼里泛着粉光，满脸喜爱。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "affection",
+        "jirai",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "4a58d8a5af77e23611e0ad8ac31e70c88e551426c00ffc680a0a5f9b97a98c03": {
+      "entry_id": "4a58d8a5af77e23611e0ad8ac31e70c88e551426c00ffc680a0a5f9b97a98c03",
+      "content_sha256": "4c67a9cf9e9620937c4207250690d020041f2a7353b157b968a083fb1414d089",
+      "relative_path": "memes/happy/022.gif",
+      "category": "happy",
+      "caption": "祥子带着猫耳头饰，闭眼微笑，样子甜美。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "happy",
+        "jirai",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "1d8a6ac6e42cf2183d2f20d62e5093776f11ca35ad5675a61681806797960457": {
+      "entry_id": "1d8a6ac6e42cf2183d2f20d62e5093776f11ca35ad5675a61681806797960457",
+      "content_sha256": "3658db784366eaa9ddd73357846c1c95d49b84405a84a438502fea02b9a061d4",
+      "relative_path": "memes/cool/010.gif",
+      "category": "cool",
+      "caption": "蓝色双马尾角色戴着星星发饰，托腮斜靠、举起手机自拍，眼神闪亮酷酷的。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "cool",
+        "jirai",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "0cbecac722d14b2c4da209e2007951246c0f6e0ffd93cdb8e1d4cb51394f3f27": {
+      "entry_id": "0cbecac722d14b2c4da209e2007951246c0f6e0ffd93cdb8e1d4cb51394f3f27",
+      "content_sha256": "c1fdfeea07694d13796decaaf1b78b69bd87076417044169f23963448aca32a0",
+      "relative_path": "memes/cool/011.gif",
+      "category": "cool",
+      "caption": "粉色蝴蝶结角色从带防盗链的门缝后露出半张脸，悄悄盯着外面。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "cool",
+        "jirai",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "40e1c8738f67b88238dadd4ba56e62e205c715a87dab9bdf0230b5466fdb51f7": {
+      "entry_id": "40e1c8738f67b88238dadd4ba56e62e205c715a87dab9bdf0230b5466fdb51f7",
+      "content_sha256": "d36eaac303f9b085ebd69e40c3cf543dc112d41ec2395f405c3860001e22fc9c",
+      "relative_path": "memes/cheer/012.gif",
+      "category": "cheer",
+      "caption": "蓝色牌子上写着“精神科”，祥子笑着竖起大拇指。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "cheer",
+        "jirai",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "c229d088c333bec086d9850afa7a03d1fb045d604d73280a4c272ef4ffb0a386": {
+      "entry_id": "c229d088c333bec086d9850afa7a03d1fb045d604d73280a4c272ef4ffb0a386",
+      "content_sha256": "b57a5044c43b3bc5e197262da8e1876e89ed98475f5ad7ea3006f9004678cf20",
+      "relative_path": "memes/affection/011.gif",
+      "category": "affection",
+      "caption": "粉色爱心背景上写着“永远爱你”，祥子双颊泛红，比出爱心。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "affection",
+        "jirai",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "0a5a014fdd63aed97e397a978478a0d3a8229ecf723e2eee306513160fb42f2f": {
+      "entry_id": "0a5a014fdd63aed97e397a978478a0d3a8229ecf723e2eee306513160fb42f2f",
+      "content_sha256": "6ff4800c50ed2459e57176b7dce20b12a87d8d5dd4627e2608ddc770bd17220b",
+      "relative_path": "memes/panic/013.gif",
+      "category": "panic",
+      "caption": "橙黄色爆炸画面，像蘑菇云升起的大爆炸场景。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "panic",
+        "jirai",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "f470db0bc8152e1cb98230b49c3f05a9a8e746bbfeef9440d747e922b7a05b2b": {
+      "entry_id": "f470db0bc8152e1cb98230b49c3f05a9a8e746bbfeef9440d747e922b7a05b2b",
+      "content_sha256": "17b049c95d6ca5f9286c636a1a9603b8bc0bbb5981966fab995c266ae913bf93",
+      "relative_path": "memes/angry/008.gif",
+      "category": "angry",
+      "caption": "粉色双马尾角色闭眼笑着举起餐刀，虽然笑着却透出危险的怒气。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "angry",
+        "jirai",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "aa50553ed7b5559bf16e50378886be5c874636705fb57cb4a5de827b5fb479b6": {
+      "entry_id": "aa50553ed7b5559bf16e50378886be5c874636705fb57cb4a5de827b5fb479b6",
+      "content_sha256": "7ac33170c1c4ff4e58e08bbe6f921b8a64ecb44bc4b941336b432cf983abb678",
+      "relative_path": "memes/happy/023.gif",
+      "category": "happy",
+      "caption": "粉色双马尾角色闭眼笑着，把一叠粉色钞票抱在脸边开心地展示。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "happy",
+        "jirai",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "f2e5c22cf737a3a6958af565a6e2ae076d8d4fe279abc370a0cd873bb7c6c4e2": {
+      "entry_id": "f2e5c22cf737a3a6958af565a6e2ae076d8d4fe279abc370a0cd873bb7c6c4e2",
+      "content_sha256": "9969a07fd654d987611541a2bf8838064a7f4289d24738522d55cafaf2c81906",
+      "relative_path": "memes/happy/024.gif",
+      "category": "happy",
+      "caption": "粉色头发角色举起双手做出猫爪动作，张嘴开心地笑。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "happy",
+        "jirai",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "b9332f8985396a865dcefa5926aee9d2838ae9a405e47c89b43d865c4d24a61f": {
+      "entry_id": "b9332f8985396a865dcefa5926aee9d2838ae9a405e47c89b43d865c4d24a61f",
+      "content_sha256": "2436fcfeb1ee0a5e97b7766046f9bc36829469007c80d5f103deb11081fde4e2",
+      "relative_path": "memes/happy/025.gif",
+      "category": "happy",
+      "caption": "幼儿园造型祥子睁大眼睛看着螺旋棒棒糖，表情呆萌。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "happy",
+        "kindergarten",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "d678dc4912d3050c94df065f1a20c24b30c493deef850789626c2e233ec28ad0": {
+      "entry_id": "d678dc4912d3050c94df065f1a20c24b30c493deef850789626c2e233ec28ad0",
+      "content_sha256": "94f0c43249e2315abe84df22ef7c3ab404abd392f664dbfae2104bee19c982fd",
+      "relative_path": "memes/fun/008.gif",
+      "category": "fun",
+      "caption": "幼儿园小祥戴着黄色帽子，开心地端着碗。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "fun",
+        "kindergarten",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "98f9540765bed4cdeb4758af0f556c5505671cce3fb81c7e7799e82c69ff6349": {
+      "entry_id": "98f9540765bed4cdeb4758af0f556c5505671cce3fb81c7e7799e82c69ff6349",
+      "content_sha256": "8b883ea6135cc22c4e767b7b01a19412e48e2b5c2ecc90001df5dd4c3e29932f",
+      "relative_path": "memes/teasing/013.gif",
+      "category": "teasing",
+      "caption": "戴黄帽子的幼儿园小祥舔着手里的黄色棒棒糖，一脸满足。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "teasing",
+        "kindergarten",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "655a2867abee74cdffbde22416532acddbee3a8635897f7d261e41cdbf2d6155": {
+      "entry_id": "655a2867abee74cdffbde22416532acddbee3a8635897f7d261e41cdbf2d6155",
+      "content_sha256": "c6ae4fda2135480fe4644c34592d3a5bdced9a7b9fff839eaecd0717b9f2c478",
+      "relative_path": "memes/happy/026.gif",
+      "category": "happy",
+      "caption": "戴帽子的幼儿园小祥闭着眼睛，满足地吃东西。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "happy",
+        "kindergarten",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "14479b3d82415b5a12c777cb59050be08db75e3e7e6e27e3cb842e1dd8179b28": {
+      "entry_id": "14479b3d82415b5a12c777cb59050be08db75e3e7e6e27e3cb842e1dd8179b28",
+      "content_sha256": "50cd56a78457f96b48c164076df15ab0afff1a0b539f757ea6726aae422aef60",
+      "relative_path": "memes/affection/012.gif",
+      "category": "affection",
+      "caption": "戴黄帽子的幼儿园小祥含着奶嘴，眼里闪着泪光喊妈妈，又乖又让人心软。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "affection",
+        "kindergarten",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "e176ee6e5c890735fe6474f7eff7ad11547b9e2e31d01b3c1bee24af019bc8a5": {
+      "entry_id": "e176ee6e5c890735fe6474f7eff7ad11547b9e2e31d01b3c1bee24af019bc8a5",
+      "content_sha256": "a264f71ab4e5e3b9e4bbc75f2d3e4ad4bc3dbda5e7be196707b36daad02cce3c",
+      "relative_path": "memes/greeting/001.gif",
+      "category": "greeting",
+      "caption": "戴黄帽子的幼儿园小祥头上冒出猫耳，笑着挥手说“HELLO!”。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "greeting",
+        "kindergarten",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "7b5fb5ee20005b56764ff0b04c5e09c4fe09b7c419938be492a0b9d9a8be6b33": {
+      "entry_id": "7b5fb5ee20005b56764ff0b04c5e09c4fe09b7c419938be492a0b9d9a8be6b33",
+      "content_sha256": "71036fc6f6c0265564649c2685a1da50abb89e0d5970c0c50c26134b29dece5a",
+      "relative_path": "memes/sleep/001.gif",
+      "category": "sleep",
+      "caption": "戴黄帽子的幼儿园小祥趴在桌上擦鼻涕，擦着擦着闭眼打起了瞌睡。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "sleep",
+        "kindergarten",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "fe42638d32066e36b6e55a4acd042aa16f52a96ae7937e766a9c6dfc386d23d6": {
+      "entry_id": "fe42638d32066e36b6e55a4acd042aa16f52a96ae7937e766a9c6dfc386d23d6",
+      "content_sha256": "33b142835efdbf51a5438ab76077fd113ec29260821d353da0dbecd6e689dd4d",
+      "relative_path": "memes/happy/027.gif",
+      "category": "happy",
+      "caption": "幼儿园小祥睁着亮黄色大眼睛，开心微笑。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "happy",
+        "kindergarten",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "94e8325db52365c7fe25dde196d8529bb04be75d72514338bd14f1863295f4fe": {
+      "entry_id": "94e8325db52365c7fe25dde196d8529bb04be75d72514338bd14f1863295f4fe",
+      "content_sha256": "dbd20d4ab5a22e55fa5f927dc05c18c3cfb21da6906941b4594e1c6a629eb7c3",
+      "relative_path": "memes/happy/028.gif",
+      "category": "happy",
+      "caption": "戴黄帽子的幼儿园小祥张嘴笑着，神情灿烂。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "happy",
+        "kindergarten",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "f05f854df55a6d0a89483be05c479ab3fd22c8e99350a4d68caff8ebd3130f06": {
+      "entry_id": "f05f854df55a6d0a89483be05c479ab3fd22c8e99350a4d68caff8ebd3130f06",
+      "content_sha256": "f52bc5a4d447918f9e113a076240c29189af467805ebdb7b8edbc25acfe596e8",
+      "relative_path": "memes/happy/029.gif",
+      "category": "happy",
+      "caption": "幼儿园小祥戴着黄帽子闭眼低头，安静地睡着了。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "happy",
+        "kindergarten",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "63b50acd2bc21ed16fe8031b667bebdffa9acad7a17abb786b09c6e246b76556": {
+      "entry_id": "63b50acd2bc21ed16fe8031b667bebdffa9acad7a17abb786b09c6e246b76556",
+      "content_sha256": "7c382aec783a7ed78d21abe4dac3fc783cd7e4e961540eeeeb2f913997bdd3d2",
+      "relative_path": "memes/happy/030.gif",
+      "category": "happy",
+      "caption": "幼儿园小祥头顶有光环，半睁着眼，表情呆滞。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "happy",
+        "kindergarten",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "2eaad539e4246de8d1515a92acc3579bffc7b94f7880bec8a42c003df4ea29ae": {
+      "entry_id": "2eaad539e4246de8d1515a92acc3579bffc7b94f7880bec8a42c003df4ea29ae",
+      "content_sha256": "f1867575fb11987c9f9e8887dc80d0ce748b887053ebd6b36948429a2a724217",
+      "relative_path": "memes/fun/009.gif",
+      "category": "fun",
+      "caption": "幼儿园小祥睁大眼睛，像被什么惊到一样呆住。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "fun",
+        "kindergarten",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "fa81f487d1c9d4631d8532ac2ba4711b7f9570841a0e3012eb235fd4641caf9f": {
+      "entry_id": "fa81f487d1c9d4631d8532ac2ba4711b7f9570841a0e3012eb235fd4641caf9f",
+      "content_sha256": "e1b85d8e4fda677c3476d0f3d4ffef963a3874aaf03904b075259f845ba0d773",
+      "relative_path": "memes/refusal/007.gif",
+      "category": "refusal",
+      "caption": "演出服祥子戴着黑色手套伸手直指前方，眼神冷淡，像在拒绝。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "refusal",
+        "stage_dress",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "1fbbac12270d088c820b37d9134da3c37c54b054d46d60566da4ee63d96dc1c4": {
+      "entry_id": "1fbbac12270d088c820b37d9134da3c37c54b054d46d60566da4ee63d96dc1c4",
+      "content_sha256": "b0e660285643b8532e512a969176b245055a2c42ec74ddbd9598f558c3b662bf",
+      "relative_path": "memes/confused/011.gif",
+      "category": "confused",
+      "caption": "演出服祥子头顶橙色问号，睁着大眼张嘴，一脸疑惑。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "confused",
+        "stage_dress",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "b2ed61a24710caa14679cd9cf6b33e68a164b21dfeedb0cd62cc2de0d1c86e28": {
+      "entry_id": "b2ed61a24710caa14679cd9cf6b33e68a164b21dfeedb0cd62cc2de0d1c86e28",
+      "content_sha256": "de128e2dc0c55dd3848497bcc8fa4f02c8313d850bb95aede5576454d04175f4",
+      "relative_path": "memes/angry/009.gif",
+      "category": "angry",
+      "caption": "演出服祥子先是半垂着眼皮，随即脸色发青、头上冒出红色怒气符号，生气了。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "angry",
+        "stage_dress",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "515a6fc0c27aa3820bf3053a281c25dbf4f6a1db7271842cfc26704b0688cd25": {
+      "entry_id": "515a6fc0c27aa3820bf3053a281c25dbf4f6a1db7271842cfc26704b0688cd25",
+      "content_sha256": "577eac365f6b11b050be77e63232b072268f939498192401e46040ad5bdb7698",
+      "relative_path": "memes/teasing/014.gif",
+      "category": "teasing",
+      "caption": "演出服祥子坐在笔记本电脑前工作。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "teasing",
+        "stage_dress",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "14f5b254ada8149f8f416e80b8f911cae977dd3c635f5f8f972f13227d2b467d": {
+      "entry_id": "14f5b254ada8149f8f416e80b8f911cae977dd3c635f5f8f972f13227d2b467d",
+      "content_sha256": "e02ae997657f169a64ab007dc7da6e9e6494abae7d6b0f53b48cff388b77b01e",
+      "relative_path": "memes/confused/012.gif",
+      "category": "confused",
+      "caption": "演出服祥子半睁双眼斜视一边，面无表情。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "confused",
+        "stage_dress",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "5502c6f9c9f0b63754f4fce29b98f04d19425a3f2ffb3dac09464a040408e29a": {
+      "entry_id": "5502c6f9c9f0b63754f4fce29b98f04d19425a3f2ffb3dac09464a040408e29a",
+      "content_sha256": "cd0856d6feebbab81c223d4b2afa6612e6034e2f406ef3bc523b281d2b0e3fdf",
+      "relative_path": "memes/panic/014.gif",
+      "category": "panic",
+      "caption": "演出服祥子紧闭双眼、咬牙流泪，满脸通红，委屈又激动。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "panic",
+        "stage_dress",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "4cd399bef50a510725969c38a8c311f8a1aaa7f5a6f29e181a15377b73c9ddfd": {
+      "entry_id": "4cd399bef50a510725969c38a8c311f8a1aaa7f5a6f29e181a15377b73c9ddfd",
+      "content_sha256": "b66da1f8c5532f0293f77249ca59b0dcfd60bc554fdd4b9fc90579c58a1dbdc2",
+      "relative_path": "memes/happy/031.gif",
+      "category": "happy",
+      "caption": "演出服祥子闭眼低头，神情平静，像在睡觉。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "happy",
+        "stage_dress",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "3516a03ca0bc5272f6e82371c4971f0938ffc49f2d955adad330f42052e64231": {
+      "entry_id": "3516a03ca0bc5272f6e82371c4971f0938ffc49f2d955adad330f42052e64231",
+      "content_sha256": "525e34e78fc13840fdcb96745da91709f3ba1aa5a76b3fa48fa6c84c120fdf68",
+      "relative_path": "memes/cool/012.gif",
+      "category": "cool",
+      "caption": "演出服祥子双手握在胸前，闭眼露出温柔的笑容。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "cool",
+        "stage_dress",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "415e2991b9db934e90ea4a3f1873caf6d8abfbe57089875b8eef742a0c2fe350": {
+      "entry_id": "415e2991b9db934e90ea4a3f1873caf6d8abfbe57089875b8eef742a0c2fe350",
+      "content_sha256": "45d5d3da9b272b3d45d9d16e6e16b1dbe5c9be0ae4ff8553adf7e2681862e215",
+      "relative_path": "memes/cheer/013.gif",
+      "category": "cheer",
+      "caption": "演出服祥子戴着黑手套竖起大拇指，笑着闪光，表示点赞。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "cheer",
+        "stage_dress",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "e86bbae69dfa17888b7b6b0103a462305ef66282278da754d05861c61d7245a2": {
+      "entry_id": "e86bbae69dfa17888b7b6b0103a462305ef66282278da754d05861c61d7245a2",
+      "content_sha256": "1dfdda4a358378663d60474b65712ad38feb12ee1ad1763ec996c17cd3a99396",
+      "relative_path": "memes/affection/013.gif",
+      "category": "affection",
+      "caption": "演出服祥子睁着闪亮的大眼睛，张嘴微笑，一脸期待。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "affection",
+        "stage_dress",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "dd67e52629a18ed01dbc9154ab94802b6a1c3d29e84f535902c0f344d9ba0e8d": {
+      "entry_id": "dd67e52629a18ed01dbc9154ab94802b6a1c3d29e84f535902c0f344d9ba0e8d",
+      "content_sha256": "d288ff58589e1316dd3a24d11a05ac08bbcfab64c0c85be531c990d506f6806f",
+      "relative_path": "memes/affection/014.gif",
+      "category": "affection",
+      "caption": "演出服祥子双眼变成爱心，脸颊旁飘着粉色爱心，开心地笑。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "affection",
+        "stage_dress",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "2415247faa3956ee2b4db454c686b01cddc94c201089a4076f0e0f05ba7b1638": {
+      "entry_id": "2415247faa3956ee2b4db454c686b01cddc94c201089a4076f0e0f05ba7b1638",
+      "content_sha256": "e0677f413edc15e76e541e4f0e23cb071f37c159b1200e43fc210c5f60ba3c95",
+      "relative_path": "memes/surprised/014.gif",
+      "category": "surprised",
+      "caption": "演出服祥子睁大眼睛、张圆小嘴，一脸惊讶。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "surprised",
+        "stage_dress",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "f943baf137634d89e495d4e5fe42e1e7c203f0635d7579ef235e813a1a366177": {
+      "entry_id": "f943baf137634d89e495d4e5fe42e1e7c203f0635d7579ef235e813a1a366177",
+      "content_sha256": "1626aa93fd8c2978d9d3dcaa018717df3745e682def6771ce302b00af6a68310",
+      "relative_path": "memes/dazed/017.gif",
+      "category": "dazed",
+      "caption": "演出服祥子闭着一只眼，手放在嘴边，露出俏皮的笑。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "dazed",
+        "stage_dress",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "15a64d27d7b7ad291c37d2e566421c3dacba6e874738a1fb5763812d2940e4ed": {
+      "entry_id": "15a64d27d7b7ad291c37d2e566421c3dacba6e874738a1fb5763812d2940e4ed",
+      "content_sha256": "e7fa2068877527d4105acfe49b9ffe0328c44900b7f596ef3cab896fe899e95a",
+      "relative_path": "memes/sad/014.gif",
+      "category": "sad",
+      "caption": "演出服祥子半眯着眼，露出小虎牙，笑得狡猾又可爱。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "sad",
+        "stage_dress",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "0dca30664b893d4acf50ef54ef0a8989b79b5dcde1e48aa1143d286de3ad7f81": {
+      "entry_id": "0dca30664b893d4acf50ef54ef0a8989b79b5dcde1e48aa1143d286de3ad7f81",
+      "content_sha256": "78ca9431dd43078c9a7cad0be14abe7c25b6789d907065967951cd3569984702",
+      "relative_path": "memes/cheer/014.gif",
+      "category": "cheer",
+      "caption": "演出服祥子笑着举起红色“100”满分牌。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "cheer",
+        "stage_dress",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "019ad0aa20417efb90b868bec63eb8d7aa374f35f52138e33da235d9b0fda95e": {
+      "entry_id": "019ad0aa20417efb90b868bec63eb8d7aa374f35f52138e33da235d9b0fda95e",
+      "content_sha256": "195c46115d777e0fb51cb72eadf48fa2646404c8f9bb7f5b2106f84fd31a9b55",
+      "relative_path": "memes/happy/032.gif",
+      "category": "happy",
+      "caption": "演出服祥子双眼闪着星光，张嘴开心地笑。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "happy",
+        "stage_dress",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "9c3339ba37c03e610014740111b90c87946a672d8052b15bb78f0ab961d5dc34": {
+      "entry_id": "9c3339ba37c03e610014740111b90c87946a672d8052b15bb78f0ab961d5dc34",
+      "content_sha256": "d09d03818f2d13e91344849332da2b708e591a40b568e8966ba0ac00b1fa7c26",
+      "relative_path": "memes/panic/015.gif",
+      "category": "panic",
+      "caption": "演出服祥子眼眶含泪、撇着嘴，委屈地忍着哭。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "panic",
+        "stage_dress",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "f3b71489247235e3ccbb0eb32f56fd33f3f02a38c556aa16fd7ed7ea4e3f4bda": {
+      "entry_id": "f3b71489247235e3ccbb0eb32f56fd33f3f02a38c556aa16fd7ed7ea4e3f4bda",
+      "content_sha256": "2177fc1c24ed5a2352a0f958b88aca596dc3ce833ba5027d00ce3edc99c82c2d",
+      "relative_path": "memes/confused/013.gif",
+      "category": "confused",
+      "caption": "演出服祥子睁大眼，一手靠近下巴，像在思考或询问。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "confused",
+        "stage_dress",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "a374210c629ae5e31876364e2810f26da69a19c68374dd87e956728f14a53208": {
+      "entry_id": "a374210c629ae5e31876364e2810f26da69a19c68374dd87e956728f14a53208",
+      "content_sha256": "d1a52781bb31bbf9791f88651225d59a90e01e917848a59a2c2fa1573bbb7374",
+      "relative_path": "memes/surprised/015.gif",
+      "category": "surprised",
+      "caption": "演出服祥子瞪大双眼、脸色发白，完全呆住。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "surprised",
+        "stage_dress",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "5f7d5cfdddbfe67a7cc25bcb2abded0ba355d7806f8738e0fc78d18c56151983": {
+      "entry_id": "5f7d5cfdddbfe67a7cc25bcb2abded0ba355d7806f8738e0fc78d18c56151983",
+      "content_sha256": "d054a39e6c7e89e73a214d7dcc087fc4357419d457040879147df8947296d5f9",
+      "relative_path": "memes/dazed/018.gif",
+      "category": "dazed",
+      "caption": "演出服祥子缩成小小一只，眼下带着黑眼圈，神情困倦。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "dazed",
+        "stage_dress",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "d9dadf2d03692824e40459fbfa6b0dc791251237ed7bbe87ab60afe5bed16243": {
+      "entry_id": "d9dadf2d03692824e40459fbfa6b0dc791251237ed7bbe87ab60afe5bed16243",
+      "content_sha256": "f448806358e86928ab1d4ad7229b4969125837279eb34ad775ff7300dec86c3c",
+      "relative_path": "memes/teasing/015.gif",
+      "category": "teasing",
+      "caption": "演出服祥子半睁着眼，举着白色圆片，露出不怀好意的笑。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "teasing",
+        "stage_dress",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "efe3a8770650895400c91fce4dbdc1f126316ce0696100f8bd1963b5c8cf1700": {
+      "entry_id": "efe3a8770650895400c91fce4dbdc1f126316ce0696100f8bd1963b5c8cf1700",
+      "content_sha256": "8ace8bea2bad327efe115d5bb7b32a4be1714332a028a920db9af6151be32727",
+      "relative_path": "memes/sad/015.gif",
+      "category": "sad",
+      "caption": "紫角祥子紧闭双眼、咬牙流泪，脸涨得通红，十分委屈。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "sad",
+        "stage_dress",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "372e2c4bf7544bc069164af3ece5a70d6d1294f5a0a7aa2654e0dc9f6a67815e": {
+      "entry_id": "372e2c4bf7544bc069164af3ece5a70d6d1294f5a0a7aa2654e0dc9f6a67815e",
+      "content_sha256": "563db674d5a3112f77b4cf79dcf8bf9f9c603bb724f283d1dcf5e605bbf5c00e",
+      "relative_path": "memes/peek/003.gif",
+      "category": "peek",
+      "caption": "演出服祥子从墙后探出半张脸，害羞地偷看。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "peek",
+        "stage_dress",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "37a6ac805a31fddb15ba0c6ac07239fe66ce95b2a5bce1afccaf434dbc1a7e88": {
+      "entry_id": "37a6ac805a31fddb15ba0c6ac07239fe66ce95b2a5bce1afccaf434dbc1a7e88",
+      "content_sha256": "f88336ec60b3d47e02c5e81ed7510d4b84794e34bcec7b098061f2dc47cb2252",
+      "relative_path": "memes/reply/005.gif",
+      "category": "reply",
+      "caption": "演出服祥子闭眼笑着，抱着一包橙色零食。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "reply",
+        "stage_dress",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "6edd36d1d5261108e0acf261aa522e42fe616a8efa93b5d3bceb1530b57fb491": {
+      "entry_id": "6edd36d1d5261108e0acf261aa522e42fe616a8efa93b5d3bceb1530b57fb491",
+      "content_sha256": "37eb32d689e1ce857174da1b8ee634c1d54bd5a02488ffab54e72618d42301ed",
+      "relative_path": "memes/refusal/008.gif",
+      "category": "refusal",
+      "caption": "演出服祥子双手交握在胸前，闭着眼睛，脸颊泛红。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "refusal",
+        "stage_dress",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "2ad88c39bf88887ba08310e68455983b68b2e3b5311f7362c862e2d2e329da5d": {
+      "entry_id": "2ad88c39bf88887ba08310e68455983b68b2e3b5311f7362c862e2d2e329da5d",
+      "content_sha256": "87a68dd0348bb6afbe124ef1e7c5fc9a45a86c4f0f9ac997d6742ca6e339c44c",
+      "relative_path": "memes/happy/033.gif",
+      "category": "happy",
+      "caption": "演出服祥子双手抬在脸旁，睁大眼睛微笑，十分可爱。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "happy",
+        "stage_dress",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "5ecbd91f0cb297472c7c58214c11f87032aba00068601ca8ccf989504fc7f472": {
+      "entry_id": "5ecbd91f0cb297472c7c58214c11f87032aba00068601ca8ccf989504fc7f472",
+      "content_sha256": "9c1544440c9bdfc9d6edc2cd34366742c123e37549b2b950cbe152e6a3913d4c",
+      "relative_path": "memes/cheer/015.gif",
+      "category": "cheer",
+      "caption": "祥子双手交握、眼神柔和地微笑，随后头顶冒出绿色的“YES”字样。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "cheer",
+        "stage_dress",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "b77d00e8a420efb504ef85da8ae0ed09b13a3c11970cbd51f64e44ca788f9cf3": {
+      "entry_id": "b77d00e8a420efb504ef85da8ae0ed09b13a3c11970cbd51f64e44ca788f9cf3",
+      "content_sha256": "9c747ae494a4c159e82b6a5a0de555eca8a043d7f57227b4ba883cde1161316b",
+      "relative_path": "memes/angry/010.gif",
+      "category": "angry",
+      "caption": "演出服祥子瞪着前方、眉头紧皱，举起黑手套握拳，一脸气呼呼的样子。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "angry",
+        "stage_dress",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "0a3982d3563358a940a15805b6abd3e682da7d8d7df66267c4cee8c35e41ad34": {
+      "entry_id": "0a3982d3563358a940a15805b6abd3e682da7d8d7df66267c4cee8c35e41ad34",
+      "content_sha256": "699f1d9a7c0b8408407357c9dc78eba9e7ccf0522c300d8a18da4f9afda5af6c",
+      "relative_path": "memes/sad/016.gif",
+      "category": "sad",
+      "caption": "演出服祥子躲在写着“求收养”的纸牌后，可怜巴巴地望着前方。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "sad",
+        "stage_dress",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "6c084f6f45a563acca895edc2811d180bc311f7579adac1d99a5e8dca086b182": {
+      "entry_id": "6c084f6f45a563acca895edc2811d180bc311f7579adac1d99a5e8dca086b182",
+      "content_sha256": "c9b3a8215f59e230d5e6fc940741f604c27722bf3afc687d6a6d5f9dd359d53e",
+      "relative_path": "memes/happy/034.gif",
+      "category": "happy",
+      "caption": "演出服祥子双手捧着脸颊，开心地笑着。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "happy",
+        "stage_dress",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "83505c7a8becbc4e8cd1978343bb2bcabc05300386754d9a0e2185047497fa59": {
+      "entry_id": "83505c7a8becbc4e8cd1978343bb2bcabc05300386754d9a0e2185047497fa59",
+      "content_sha256": "f399f7774e78f9f1ab10dfe84e6379ca177d5c6e35855595576a4b2fb510e4d0",
+      "relative_path": "memes/cool/013.gif",
+      "category": "cool",
+      "caption": "演出服祥子捧着杯子，闭眼满足地喝东西。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "cool",
+        "stage_dress",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "99470259324ba587de1bb47de6f0d751428039d4fb9436ecd268d114b4013c80": {
+      "entry_id": "99470259324ba587de1bb47de6f0d751428039d4fb9436ecd268d114b4013c80",
+      "content_sha256": "494722e302bede2540b12dfa77edaa2671c073c52b911c2a3cc1e3992a1efd32",
+      "relative_path": "memes/happy/035.gif",
+      "category": "happy",
+      "caption": "演出服祥子双手托在脸旁，眼神发亮，露出甜美笑容。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "happy",
+        "stage_dress",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "26d1869e855bc0d54b318ab609b152449b4f572a672cbd5ae734f7cd7af6dfbd": {
+      "entry_id": "26d1869e855bc0d54b318ab609b152449b4f572a672cbd5ae734f7cd7af6dfbd",
+      "content_sha256": "70fbf65df4911a43fdd3d4543df259c3574084e4bcbb1376fe9c94be120de61b",
+      "relative_path": "memes/confused/014.gif",
+      "category": "confused",
+      "caption": "演出服祥子睁大眼睛，嘴巴微张，神情有些困惑。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "confused",
+        "stage_dress",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "f82449db23b7ce348f168990e90a79fb2b997c6e2a258fab46259b7da78aaeb0": {
+      "entry_id": "f82449db23b7ce348f168990e90a79fb2b997c6e2a258fab46259b7da78aaeb0",
+      "content_sha256": "f41f348e5bca69638870781f92df220c1ea196fb5703ddf3da80b94c68b10591",
+      "relative_path": "memes/teasing/016.gif",
+      "category": "teasing",
+      "caption": "演出服祥子眯着眼把手放在嘴边，露出带点小得意的坏笑。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "teasing",
+        "stage_dress",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "89304fb975fbe80059dd3fab2e4ed9c44e0031f321fa4f9cb4fadfc9b03adac8": {
+      "entry_id": "89304fb975fbe80059dd3fab2e4ed9c44e0031f321fa4f9cb4fadfc9b03adac8",
+      "content_sha256": "ad1f628ea270952e842cec95260642ce2d531e447a21fd9c50d31c9850276422",
+      "relative_path": "memes/affection/015.gif",
+      "category": "affection",
+      "caption": "演出服祥子闭眼微笑，手放在嘴边做飞吻动作。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "affection",
+        "stage_dress",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "d0ba21c6d322887835f6da7591ad06c4b0e5a121a0cdf48f0c2f0d2f039594ef": {
+      "entry_id": "d0ba21c6d322887835f6da7591ad06c4b0e5a121a0cdf48f0c2f0d2f039594ef",
+      "content_sha256": "d3b9524322802d6e073b685dc7bea43812624789f5ff68b320f275c61f461a25",
+      "relative_path": "memes/happy/036.gif",
+      "category": "happy",
+      "caption": "演出服祥子睁着闪亮的大眼睛，抬起双手，开心地笑。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "happy",
+        "stage_dress",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "0ee283cce4d252b12ec6b2f093afae836b91895f872e794bd7618d9d0b46b219": {
+      "entry_id": "0ee283cce4d252b12ec6b2f093afae836b91895f872e794bd7618d9d0b46b219",
+      "content_sha256": "ac5a0f732ac2232d8c9742087d2219c3d2cb644004ce94402eb61c4689f9a871",
+      "relative_path": "memes/cool/014.gif",
+      "category": "cool",
+      "caption": "演出服祥子拿着绿色杯子与饭团，闭眼开心地吃喝。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "cool",
+        "stage_dress",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "6b28ee83790f421a0c8c977e01c50868d26b50cf62afaebf248172d047acc78d": {
+      "entry_id": "6b28ee83790f421a0c8c977e01c50868d26b50cf62afaebf248172d047acc78d",
+      "content_sha256": "afddf27592dc646d19505ef2dca6fc2a6953b4b704f30bdd8b8f5e605093797b",
+      "relative_path": "memes/affection/016.gif",
+      "category": "affection",
+      "caption": "演出服祥子双手捧脸，双眼变成爱心，周围飘着爱心。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "affection",
+        "stage_dress",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "d664cc6c5b7a95c0868fd05deff5bffe675db19bdc70f0f596d25fb7cebec7e6": {
+      "entry_id": "d664cc6c5b7a95c0868fd05deff5bffe675db19bdc70f0f596d25fb7cebec7e6",
+      "content_sha256": "60be71c235635925f873bbe222558d79526c6505ca223ccaa75ba731a026366b",
+      "relative_path": "memes/happy/037.gif",
+      "category": "happy",
+      "caption": "演出服祥子睁着明亮的眼睛，露出温柔甜美的微笑。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "happy",
+        "stage_dress",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "ec6614555bbb1ea91e4a25f921d13580112314926bb4b0e5df95eaf07d0cb525": {
+      "entry_id": "ec6614555bbb1ea91e4a25f921d13580112314926bb4b0e5df95eaf07d0cb525",
+      "content_sha256": "b57e3631b4416bd05358f52cfe6137ec72ae3fdcb44d000eae9932edd00273b3",
+      "relative_path": "memes/angry/011.gif",
+      "category": "angry",
+      "caption": "演出服祥子皱眉咬牙，露出小虎牙，气呼呼地瞪着眼睛。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "angry",
+        "stage_dress",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "94fcb73c4d836db872973b65f49329e9469350077aff5f9ea69d6af722838dd8": {
+      "entry_id": "94fcb73c4d836db872973b65f49329e9469350077aff5f9ea69d6af722838dd8",
+      "content_sha256": "b284481864544c1ec1bfa6f95d6395851350ca6d8e8061cb079f14e969d2a626",
+      "relative_path": "memes/reply/006.gif",
+      "category": "reply",
+      "caption": "演出服祥子双手捧着报纸认真阅读。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "reply",
+        "stage_dress",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "2d8cc9b4533fc329cfcb989a945969a1b720b8f10db5ff4aeff4d3e38a09f51d": {
+      "entry_id": "2d8cc9b4533fc329cfcb989a945969a1b720b8f10db5ff4aeff4d3e38a09f51d",
+      "content_sha256": "aee1e4b7c9ee29fd3ab51bea9154a43337abb63a10d2a41acfbf4024eaeeb17c",
+      "relative_path": "memes/sad/017.gif",
+      "category": "sad",
+      "caption": "演出服祥子闭眼张大嘴嚎啕大哭，泪如雨下。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "sad",
+        "stage_dress",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "2525aa864d4a9e8b6620eed0302cba3013caf68fd94ac60c51249d9d65606da7": {
+      "entry_id": "2525aa864d4a9e8b6620eed0302cba3013caf68fd94ac60c51249d9d65606da7",
+      "content_sha256": "5c118297931e2450a5ea8e4801a9e8fa6ef0a0ba912a74c4488b5ffb7ca769b6",
+      "relative_path": "memes/panic/016.gif",
+      "category": "panic",
+      "caption": "演出服祥子紧闭双眼、张大嘴巴，像被吓到一样惊叫出声。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "panic",
+        "stage_dress",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "0dbaef46e3216b711bd4eae898107738246618780ac2ea631d54ad4a1a8c7574": {
+      "entry_id": "0dbaef46e3216b711bd4eae898107738246618780ac2ea631d54ad4a1a8c7574",
+      "content_sha256": "f9d4521296c08b37beff2ed8723a271d31a95b36ca564bd12e8e377482759768",
+      "relative_path": "memes/sad/018.gif",
+      "category": "sad",
+      "caption": "演出服祥子手里举着白色纸片，委屈地大哭起来。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "sad",
+        "stage_dress",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "73e750ab2fa26443a65f7f240e49a84ab70dda647cf6f05b64871884210dcd11": {
+      "entry_id": "73e750ab2fa26443a65f7f240e49a84ab70dda647cf6f05b64871884210dcd11",
+      "content_sha256": "ba3989c9c67ef70f7bf8a2269f32e8fa43a1a31a1228a0c553ecacb3c38ab09c",
+      "relative_path": "memes/sleep/002.gif",
+      "category": "sleep",
+      "caption": "演出服祥子裹在白色被子里，只露出头，闭眼安睡。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "sleep",
+        "stage_dress",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "f034144dda95c00eb082b977d86d82a34b0bab0f6f0736acfb8a9e1c00b1e83c": {
+      "entry_id": "f034144dda95c00eb082b977d86d82a34b0bab0f6f0736acfb8a9e1c00b1e83c",
+      "content_sha256": "b58118a9f6c737e060aa37f22e2d2ef2805460f09bf075220ff72fe266cc16be",
+      "relative_path": "memes/sad/019.gif",
+      "category": "sad",
+      "caption": "演出服祥子双手捂在嘴边，眼泪汪汪，委屈地抽泣。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "sad",
+        "stage_dress",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "af111860017d5603085daab9da3335defb5bad4bc03b7e595d1972f0564b7497": {
+      "entry_id": "af111860017d5603085daab9da3335defb5bad4bc03b7e595d1972f0564b7497",
+      "content_sha256": "209aa3d8ae4a7d1512643547c5553d0bc70b7886bd2c3a4c9c50c4a6589fb942",
+      "relative_path": "memes/shy/005.gif",
+      "category": "shy",
+      "caption": "演出服祥子把墨镜推到头顶，睁大闪亮的眼睛、脸颊泛红，害羞地抿着嘴。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "shy",
+        "stage_dress",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "08990102c1c73f81cafd2f0cece2a2b61a9074f34d0986d77ad5d7f01ec749d9": {
+      "entry_id": "08990102c1c73f81cafd2f0cece2a2b61a9074f34d0986d77ad5d7f01ec749d9",
+      "content_sha256": "10017da9ad06ae428c2da7c85743f42fceb18d8d721c69d3c4b1cb44c0738e71",
+      "relative_path": "memes/happy/038.gif",
+      "category": "happy",
+      "caption": "演出服祥子戴着黑手套举起双手，露出开心的笑容。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "happy",
+        "stage_dress",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "bd63446464623bda49afe02a80ebc5c45b6ca647ad506a3b1cb117f44d98d752": {
+      "entry_id": "bd63446464623bda49afe02a80ebc5c45b6ca647ad506a3b1cb117f44d98d752",
+      "content_sha256": "fa69c1b46444a3b4bfd914b3226803e8d4fa4fcb841ce0c0c28d7b0400fd7bfc",
+      "relative_path": "memes/affection/017.gif",
+      "category": "affection",
+      "caption": "演出服祥子被一只大手摸头，闭眼脸红，露出舒服安心的微笑。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "affection",
+        "stage_dress",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "db2d985e49ffaf663198c6d9a279e4326932fda7a49bb396693518eece415c50": {
+      "entry_id": "db2d985e49ffaf663198c6d9a279e4326932fda7a49bb396693518eece415c50",
+      "content_sha256": "cde538eb8ece57f6322f6e221c158fd819041619ee11efb8ab0904b39aebdf57",
+      "relative_path": "memes/money/007.gif",
+      "category": "money",
+      "caption": "演出服祥子抱着一叠粉色钞票，眼睛睁得圆圆的，像在数钱。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "money",
+        "stage_dress",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "15ccd4f5dac889a0a25f12b58ac03cd7c54195772acaced18fb2501da91d726d": {
+      "entry_id": "15ccd4f5dac889a0a25f12b58ac03cd7c54195772acaced18fb2501da91d726d",
+      "content_sha256": "21df4b728c8d35bce22fca836eb3fc13d9c3eb3f2f9e24415f7f3eadb17f6438",
+      "relative_path": "memes/angry/012.gif",
+      "category": "angry",
+      "caption": "演出服祥子笑着举起餐刀，眼神发直，笑容里带着危险的怒气。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "angry",
+        "stage_dress",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "ad44918b2ab025375f155994042d1d436e523890be7f7cfc6500696bd7a3960d": {
+      "entry_id": "ad44918b2ab025375f155994042d1d436e523890be7f7cfc6500696bd7a3960d",
+      "content_sha256": "f7bba3912cfa6c3358ec0fa551196af0c46b29a657ac48a2191b67671d0a56f7",
+      "relative_path": "memes/cool/015.gif",
+      "category": "cool",
+      "caption": "演出服祥子闭眼开心唱歌，头上飘着黄色音符。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "cool",
+        "stage_dress",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "73cfde3410e8900e9930f43acc5ccdfaa3c6e6aa3ffa153bb678a92b2f9105b7": {
+      "entry_id": "73cfde3410e8900e9930f43acc5ccdfaa3c6e6aa3ffa153bb678a92b2f9105b7",
+      "content_sha256": "7d385680201e5b72129a5053b4a373bea0989db334c9c304f5cc74eaf60bb999",
+      "relative_path": "memes/happy/039.gif",
+      "category": "happy",
+      "caption": "演出服祥子趴在桌上闭眼睡着了。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "happy",
+        "stage_dress",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "b2a70211f8875c38b6e5404c06c4ff12011692c443a8431cf9e96bbaa124e2c1": {
+      "entry_id": "b2a70211f8875c38b6e5404c06c4ff12011692c443a8431cf9e96bbaa124e2c1",
+      "content_sha256": "6fce229cf6646ef4b74071109e3d805b2fc85544258d3050988be3435ae253bb",
+      "relative_path": "memes/teasing/017.gif",
+      "category": "teasing",
+      "caption": "演出服祥子低头看着手里的黄色小册子，神情专注。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "teasing",
+        "stage_dress",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "81ed2932975f01b325c47c61e5ee615a0a98d2ed850aebba6980e0af82ec57df": {
+      "entry_id": "81ed2932975f01b325c47c61e5ee615a0a98d2ed850aebba6980e0af82ec57df",
+      "content_sha256": "b245b18ec066811f765c7cf0ba71cdab7447b444dedf30b13b79c14c530a746f",
+      "relative_path": "memes/affection/018.gif",
+      "category": "affection",
+      "caption": "演出服祥子戴着黑手套，双颊泛红，闭眼害羞地微笑。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "affection",
+        "stage_dress",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "d92e4d65e3c754cd80f21d74fc24e1843ec7fd6a105bd6829da9e7f860afcfdc": {
+      "entry_id": "d92e4d65e3c754cd80f21d74fc24e1843ec7fd6a105bd6829da9e7f860afcfdc",
+      "content_sha256": "1557b4886d5cc3d049343ae14416e2e814cdc28b774bb7ecdbe4d8575d254e18",
+      "relative_path": "memes/peek/004.gif",
+      "category": "peek",
+      "caption": "演出服祥子躲在棕色箱子后面，只露出一双眼睛偷看。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "peek",
+        "stage_dress",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "04d500094f97ba3bb2d21ead7032210479bf89fa2ff0db86bda6581ded170c15": {
+      "entry_id": "04d500094f97ba3bb2d21ead7032210479bf89fa2ff0db86bda6581ded170c15",
+      "content_sha256": "7f0e026c4a9d57421608d4c01c50baf4816c9795546a5090cd11bcadf604827e",
+      "relative_path": "memes/fun/010.gif",
+      "category": "fun",
+      "caption": "演出服祥子双手扶着方向盘，开心地笑着开车。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "fun",
+        "stage_dress",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "65b2d529251111f68b5bdbb49b3976450a64aa0ee4081cb4750df73ac00606ce": {
+      "entry_id": "65b2d529251111f68b5bdbb49b3976450a64aa0ee4081cb4750df73ac00606ce",
+      "content_sha256": "379ca93ee9b9f3ca42c08ddaf186f6e40a6c06d496545e0245c03ce55a65cd43",
+      "relative_path": "memes/sad/020.gif",
+      "category": "sad",
+      "caption": "演出服祥子捧着食物，闭眼张嘴，吃得很激动。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "sad",
+        "stage_dress",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "d16e7adcef37e286c9825a13d3a5a99f16efe43f549276a5f30322a4a58d9308": {
+      "entry_id": "d16e7adcef37e286c9825a13d3a5a99f16efe43f549276a5f30322a4a58d9308",
+      "content_sha256": "7f61c0e8e09ba6245d6c779d27a7a0fe587b84e1b92add86026e3d34b86a0c8b",
+      "relative_path": "memes/angry/013.gif",
+      "category": "angry",
+      "caption": "演出服祥子低头看着手里的手机，表情专注。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "angry",
+        "stage_dress",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "558dde22ce524053349530cded788cc97f69aa4006d620c6acc7f728bc41f7dd": {
+      "entry_id": "558dde22ce524053349530cded788cc97f69aa4006d620c6acc7f728bc41f7dd",
+      "content_sha256": "b3d527ba6711ff389857ada34d174ac8b824a03d8132f62927a175b85ecafefb",
+      "relative_path": "memes/shy/006.gif",
+      "category": "shy",
+      "caption": "演出服祥子闭眼微笑，双手害羞地放在嘴边。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "shy",
+        "stage_dress",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "22626a6716f0ef1f3ab9d57bed8445f5aafcc96fcae3037435f2a87644783d92": {
+      "entry_id": "22626a6716f0ef1f3ab9d57bed8445f5aafcc96fcae3037435f2a87644783d92",
+      "content_sha256": "ae84942c257b6a068f1c9ca0af5021bb0615948032c9544a155e3824b26fb0c7",
+      "relative_path": "memes/angry/014.gif",
+      "category": "angry",
+      "caption": "演出服祥子垂着眼睛，瘪着嘴，一脸低落难过。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "angry",
+        "stage_dress",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "d58366db6562e84c2c0b88daa540679d14fb0474f7dd2d71dd3eb587bf9bdb78": {
+      "entry_id": "d58366db6562e84c2c0b88daa540679d14fb0474f7dd2d71dd3eb587bf9bdb78",
+      "content_sha256": "0c3b2af21b0f51ceab165dbaa5f8672f4621a4724d355882f9a37e9b0d4254b4",
+      "relative_path": "memes/affection/019.gif",
+      "category": "affection",
+      "caption": "演出服祥子睁大闪亮的眼睛，抬手向人示意，脸颊泛红。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "affection",
+        "stage_dress",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "9a762e2ccf89795a66600b450588950d70f99168796c9dbf2f9b2b6733a32270": {
+      "entry_id": "9a762e2ccf89795a66600b450588950d70f99168796c9dbf2f9b2b6733a32270",
+      "content_sha256": "8eb6f02dc8fb35c9f17649c76698283249608e68ed816bd8958f69f38ca6fd52",
+      "relative_path": "memes/teasing/018.gif",
+      "category": "teasing",
+      "caption": "演出服祥子眨眼微笑，周围闪烁着金色星光，显得自信开心。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "teasing",
+        "stage_dress",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "d994b6efc0ac139da00a801ff19008b9f197ecf42a885e2786d7bd6e85619e02": {
+      "entry_id": "d994b6efc0ac139da00a801ff19008b9f197ecf42a885e2786d7bd6e85619e02",
+      "content_sha256": "53bebc9a5896a653f4e68686be81b9f977f5b08d426e177f649e650654f854fe",
+      "relative_path": "memes/cool/016.gif",
+      "category": "cool",
+      "caption": "演出服祥子抬手后右半张脸隐入黑暗，露出一只发红光的眼睛，气氛中二又危险。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "cool",
+        "stage_dress",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "7e3ae660dcb5752e98574a7c56e653857c06188b626a93dbfad7bd1fc67f16f6": {
+      "entry_id": "7e3ae660dcb5752e98574a7c56e653857c06188b626a93dbfad7bd1fc67f16f6",
+      "content_sha256": "718a1595bde88a0ea6abbc315dd025c8d933870205068b593472d837beff1a0d",
+      "relative_path": "memes/refusal/009.gif",
+      "category": "refusal",
+      "caption": "演出服祥子戴着黑手套托着脸，半眯着眼露出意味深长的坏笑。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "refusal",
+        "stage_dress",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "5c717a1618d4dbbc5316fad36f892d8f0fbf9d9f014ba9c0f9cc20051ce78ce0": {
+      "entry_id": "5c717a1618d4dbbc5316fad36f892d8f0fbf9d9f014ba9c0f9cc20051ce78ce0",
+      "content_sha256": "1b5ed08404989962ac2ae7b741930b9c53e1ebc0030803e4a2411634a42faa7a",
+      "relative_path": "memes/panic/017.gif",
+      "category": "panic",
+      "caption": "演出服祥子微微抬头，眼神茫然，有点困惑担心。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "panic",
+        "stage_dress",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "e3a546d6a7310a07b20f6a4068c8b3aa8f3311eec38cb2d66b9ba9049b26b439": {
+      "entry_id": "e3a546d6a7310a07b20f6a4068c8b3aa8f3311eec38cb2d66b9ba9049b26b439",
+      "content_sha256": "7f1a8e172b6c9b04dfca9ca1d02072eade4ff33918d1893905e72cb09fb71d54",
+      "relative_path": "memes/affection/020.gif",
+      "category": "affection",
+      "caption": "演出服祥子闭眼抱着一只小玩偶，脸贴上去，安心又温柔。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "affection",
+        "stage_dress",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "00d5246c4c374fd0c063d959ac8da43184ae7d6feab026501727cd391da0284a": {
+      "entry_id": "00d5246c4c374fd0c063d959ac8da43184ae7d6feab026501727cd391da0284a",
+      "content_sha256": "2683e86d92944e6a45eaeaab262d50c0b615fcf7756e26a20ca4b11ea5e6612b",
+      "relative_path": "memes/happy/040.gif",
+      "category": "happy",
+      "caption": "演出服祥子闭眼露出极其灿烂的笑容，十分满足。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "happy",
+        "stage_dress",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "ea41bf7ca4c749d994b4ee6b90f0a772713dfa76e57fd0dcc2c49fc6097b96bd": {
+      "entry_id": "ea41bf7ca4c749d994b4ee6b90f0a772713dfa76e57fd0dcc2c49fc6097b96bd",
+      "content_sha256": "5ec0124276063be03afd0fc4e1584ac991fdbbf1fcfcfe8c49f66d7f964ab56d",
+      "relative_path": "memes/surprised/016.gif",
+      "category": "surprised",
+      "caption": "演出服祥子睁圆眼睛、张着嘴，被吓得一愣。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "surprised",
+        "stage_dress",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "a200219e44527a9fd5057c73444effedd2a246fb3c309dff9e44bd04c17abe6a": {
+      "entry_id": "a200219e44527a9fd5057c73444effedd2a246fb3c309dff9e44bd04c17abe6a",
+      "content_sha256": "21a2546d6d8f3b1d7e8d526210ea4def723707804beb958bde75575f6b5c0393",
+      "relative_path": "memes/panic/018.gif",
+      "category": "panic",
+      "caption": "演出服祥子双眼发白、张大嘴巴，一脸慌张震惊。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "panic",
+        "stage_dress",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "bc265e75c344d790e133331ad86e9993f6b0f30799572af196eeb7a4bdfb3ace": {
+      "entry_id": "bc265e75c344d790e133331ad86e9993f6b0f30799572af196eeb7a4bdfb3ace",
+      "content_sha256": "d7e6a74f035772dffd9eb6bb1d52ac58130630b7195a5a0192aa2322d6e6c911",
+      "relative_path": "memes/cheer/016.gif",
+      "category": "cheer",
+      "caption": "草莓祥子眨着一只眼，笑着竖起大拇指，周围闪光。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "cheer",
+        "strawberry",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "04d58f8aacd8e6b06f532481d46c90b050612cdd753d9f04c497d45f5a818ab6": {
+      "entry_id": "04d58f8aacd8e6b06f532481d46c90b050612cdd753d9f04c497d45f5a818ab6",
+      "content_sha256": "02ecbde4b5f7d1163c3544bfcb8ef6756189ffba66c4f193c30d9a63ca20fb5f",
+      "relative_path": "memes/confused/015.gif",
+      "category": "confused",
+      "caption": "草莓祥子手指抵着下巴，抬眼思考，一脸疑惑。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "confused",
+        "strawberry",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "9faafc6b11bb1f3e0f4aaaa8509d56b759f7e42b9c8e8b7b691e300422d8f16b": {
+      "entry_id": "9faafc6b11bb1f3e0f4aaaa8509d56b759f7e42b9c8e8b7b691e300422d8f16b",
+      "content_sha256": "514f221563e341210439b31091f0b27c80d166e59f53f60abc037e5bda59b9d2",
+      "relative_path": "memes/panic/019.gif",
+      "category": "panic",
+      "caption": "草莓祥子眼眶含泪，双手握在胸前，委屈地瘪嘴。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "panic",
+        "strawberry",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "aa70cd368f811cb266236a96c675af2cf12092337557c660cffd3d6be86320f3": {
+      "entry_id": "aa70cd368f811cb266236a96c675af2cf12092337557c660cffd3d6be86320f3",
+      "content_sha256": "de3f5dd64a1d079dd1bd8df7f393d4be3aa87f448822efc00a1d5f5075129887",
+      "relative_path": "memes/happy/041.gif",
+      "category": "happy",
+      "caption": "草莓祥子睁大闪亮的眼睛，张嘴开心地笑。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "happy",
+        "strawberry",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "5684d0c058f6a7f9ea46b56cee43fd313cf4dcb3935feb794b3594a9fad1a24c": {
+      "entry_id": "5684d0c058f6a7f9ea46b56cee43fd313cf4dcb3935feb794b3594a9fad1a24c",
+      "content_sha256": "c0e4194c23a35e2b87407f251c2a7817bf05fa846268fb6c5a24d390a7078dd0",
+      "relative_path": "memes/chill/004.gif",
+      "category": "chill",
+      "caption": "草莓祥子闭眼端着茶杯喝茶，一脸惬意。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "chill",
+        "strawberry",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "cfb74961cca6ccfab1771d4a17fb2bb6a95e6ada20725f6794f6f4cd9d09f40b": {
+      "entry_id": "cfb74961cca6ccfab1771d4a17fb2bb6a95e6ada20725f6794f6f4cd9d09f40b",
+      "content_sha256": "9e9c0307143643934afb6921bcbc5cba956736135b506fb846e73a1d18cf6b90",
+      "relative_path": "memes/happy/042.gif",
+      "category": "happy",
+      "caption": "草莓祥子闭眼捧着食物，幸福地吃着。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "happy",
+        "strawberry",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "e94894b5f29580b98843529394c5531ecb471bf2f031394a8976e2bc1202ad29": {
+      "entry_id": "e94894b5f29580b98843529394c5531ecb471bf2f031394a8976e2bc1202ad29",
+      "content_sha256": "187d30d424791f5d396c393f9c3cc35ae3178745733cffb5ab9f97478dd38e1e",
+      "relative_path": "memes/panic/020.gif",
+      "category": "panic",
+      "caption": "草莓祥子紧闭双眼、张大嘴巴，脸上带着泪滴，像在委屈地哭闹。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "panic",
+        "strawberry",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "fd0c43a38bb4807b7055e3ce717f9c39f237363c93ff5e217c8ac7d842605b59": {
+      "entry_id": "fd0c43a38bb4807b7055e3ce717f9c39f237363c93ff5e217c8ac7d842605b59",
+      "content_sha256": "63b4368464993e76d0544a4c9f7236f08e2055f749dd4063c47b55bbf9d2ebea",
+      "relative_path": "memes/happy/043.gif",
+      "category": "happy",
+      "caption": "草莓祥子抱着一篮红草莓，睁大眼睛开心地笑。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "happy",
+        "strawberry",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "e66108048ac0ea040c4c0ce303ca68bd2f043b6a1776da64879c23c85aefef98": {
+      "entry_id": "e66108048ac0ea040c4c0ce303ca68bd2f043b6a1776da64879c23c85aefef98",
+      "content_sha256": "ec139a54885a05a885cf369b44b00a82dfa84630836a6d4166d1d32df9cfe503",
+      "relative_path": "memes/surprised/017.gif",
+      "category": "surprised",
+      "caption": "草莓祥子瞪大双眼、脸色发白，整个人惊呆了。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "surprised",
+        "strawberry",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "ced15e0970dad64344f7197d76b3eb43b93cba5e916e59408aad23b8b981b2ff": {
+      "entry_id": "ced15e0970dad64344f7197d76b3eb43b93cba5e916e59408aad23b8b981b2ff",
+      "content_sha256": "3c26eda05475bd34c1eb7938d159cbc216564e06d75167e134d759ab79a8b8f5",
+      "relative_path": "memes/sad/021.gif",
+      "category": "sad",
+      "caption": "草莓祥子闭眼微笑，神情温柔甜美。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "sad",
+        "strawberry",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "68cf40ff87470e9aa3b8ba1a093e014b148dd7f079bf9a5ce292299f35d1e11f": {
+      "entry_id": "68cf40ff87470e9aa3b8ba1a093e014b148dd7f079bf9a5ce292299f35d1e11f",
+      "content_sha256": "746dbd73d62935515a8efa5d37857f5679400009d230b91a842b789d935c0b3d",
+      "relative_path": "memes/surprised/018.gif",
+      "category": "surprised",
+      "caption": "草莓祥子半垂着眼皮，面无表情地发呆。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "surprised",
+        "strawberry",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "1b679f7a4f55476572b2ac3816492019e778e3ec1524def218356d06d121f2f1": {
+      "entry_id": "1b679f7a4f55476572b2ac3816492019e778e3ec1524def218356d06d121f2f1",
+      "content_sha256": "d918d4fe2d694d3b91914490970c0da1a485044018173b58c054ca22df64fc94",
+      "relative_path": "memes/dazed/019.gif",
+      "category": "dazed",
+      "caption": "草莓祥子闭眼歪头，露出俏皮甜美的笑。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "dazed",
+        "strawberry",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "64a079b11d024c26182826b999592eabd6c3ace46f9171d17a2f85004e30ae2d": {
+      "entry_id": "64a079b11d024c26182826b999592eabd6c3ace46f9171d17a2f85004e30ae2d",
+      "content_sha256": "72e6a409ef8075619b8793f350f722be38558e7f542145e3ff9b1b86232985dc",
+      "relative_path": "memes/teasing/019.gif",
+      "category": "teasing",
+      "caption": "草莓祥子坐在笔记本电脑前认真工作。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "teasing",
+        "strawberry",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "0ab7412b30e398b64f583eff20a0db32af24c44df01149d064e2176b263d8efb": {
+      "entry_id": "0ab7412b30e398b64f583eff20a0db32af24c44df01149d064e2176b263d8efb",
+      "content_sha256": "a6fa1f984be18d1458525c7a8a7773361726083045be4495e9c5b5753235e091",
+      "relative_path": "memes/angry/015.gif",
+      "category": "angry",
+      "caption": "草莓祥子半睁着眼，面无表情，像在无语地拒绝。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "angry",
+        "strawberry",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "2b40d667db665a90c7799f156cbfcad6fd1be68f8f1010aa395ecd5eae305042": {
+      "entry_id": "2b40d667db665a90c7799f156cbfcad6fd1be68f8f1010aa395ecd5eae305042",
+      "content_sha256": "5b6b20cbb1bf75c417bc188764e78c606a238d68821563fb3b837dffd37ce884",
+      "relative_path": "memes/affection/021.gif",
+      "category": "affection",
+      "caption": "草莓祥子双眼变成粉色爱心，脸颊飘着爱心，双手捧脸。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "affection",
+        "strawberry",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "0dbd10e9add3dd74040fc06e3b536dbbe394a01dcc77eb0e3600cc1ad0f911d3": {
+      "entry_id": "0dbd10e9add3dd74040fc06e3b536dbbe394a01dcc77eb0e3600cc1ad0f911d3",
+      "content_sha256": "053c02b6f5ef583205b7a810e3a7401cff90cd29c7fe1cc2e855aeba8bfea2dc",
+      "relative_path": "memes/affection/022.gif",
+      "category": "affection",
+      "caption": "草莓祥子双眼闪着星星光，双手交握在胸前，十分期待。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "affection",
+        "strawberry",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "c5714c4abf2da60aac0d2cd73eeea27e6ecee96a653eeae81f17deaefa1c8e3c": {
+      "entry_id": "c5714c4abf2da60aac0d2cd73eeea27e6ecee96a653eeae81f17deaefa1c8e3c",
+      "content_sha256": "cc931d5355c379e22faed8b8c3798ad09c3b866bae8537ae7c30a9c29afe294b",
+      "relative_path": "memes/confused/016.gif",
+      "category": "confused",
+      "caption": "草莓祥子头顶橙色问号，闭眼笑着，一脸疑惑。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "confused",
+        "strawberry",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "281011edad6d438c85d1ccc3974ed2863101c946a2af3ced8d68b3a496319ae6": {
+      "entry_id": "281011edad6d438c85d1ccc3974ed2863101c946a2af3ced8d68b3a496319ae6",
+      "content_sha256": "363481a4d749325f1020389fb85ad4faad2564574c7efd255a2476fb13270788",
+      "relative_path": "memes/surprised/019.gif",
+      "category": "surprised",
+      "caption": "草莓祥子睁圆眼睛、张着小嘴，露出惊讶表情。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "surprised",
+        "strawberry",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "df83f95457bd007d98f08bc197f78f0e71198121c7b3b20358ecc88e6f3a9b0f": {
+      "entry_id": "df83f95457bd007d98f08bc197f78f0e71198121c7b3b20358ecc88e6f3a9b0f",
+      "content_sha256": "e3421f913754d9f32054430f2fdfa7e88fe0f11cb1a75fd01aa56b9425f47ce5",
+      "relative_path": "memes/angry/016.gif",
+      "category": "angry",
+      "caption": "草莓祥子抱着一颗草莓，皱眉鼓腮，气呼呼地瞪着前方。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "angry",
+        "strawberry",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "f2aa2ed74495349e850bf47c5e93139f87ee4eee7d5b0b90783bea7455ef045b": {
+      "entry_id": "f2aa2ed74495349e850bf47c5e93139f87ee4eee7d5b0b90783bea7455ef045b",
+      "content_sha256": "7dfdbc0f05ba29efd9e822e068e8f7d5548cca79778db11fb0cb4ccbb15b52dd",
+      "relative_path": "memes/dazed/020.gif",
+      "category": "dazed",
+      "caption": "月之森校服祥子站在暗处，半睁着眼，头顶省略号，一副困倦无语的样子。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "dazed",
+        "tsukinomori",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "5145f7539f5a08f5d20ffbdf7095c7173b34098c7fa4685452968819251fe6bb": {
+      "entry_id": "5145f7539f5a08f5d20ffbdf7095c7173b34098c7fa4685452968819251fe6bb",
+      "content_sha256": "3d977ac20267133ed8c9dcbdd36c2be4da52a32ee0a00efc431f95d07d4e3899",
+      "relative_path": "memes/dazed/021.gif",
+      "category": "dazed",
+      "caption": "月之森校服祥子半眯着眼，举着白色圆片，露出狡黠的笑。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "dazed",
+        "tsukinomori",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "56923b974f1c1985b2c9c94d7330783ebc30e56ecab90d4503900be337f58291": {
+      "entry_id": "56923b974f1c1985b2c9c94d7330783ebc30e56ecab90d4503900be337f58291",
+      "content_sha256": "e6328c092db4a098897ba407b44cc10b050fdf030401c8dac3f7d2f473021160",
+      "relative_path": "memes/sad/022.gif",
+      "category": "sad",
+      "caption": "月之森校服祥子闭紧双眼、脸颊泛红，害羞地缩着。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "sad",
+        "tsukinomori",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "b285c6f38a06367f2aa92b0e0fd9fde532f3c7aff6a53451752038c845170fb2": {
+      "entry_id": "b285c6f38a06367f2aa92b0e0fd9fde532f3c7aff6a53451752038c845170fb2",
+      "content_sha256": "87a1bc438c95bf9876fa056da87d83b2795adb5ea7740fb6bd7cda73f4ed53d2",
+      "relative_path": "memes/affection/023.gif",
+      "category": "affection",
+      "caption": "月之森校服祥子双手捧脸，双眼变成粉色爱心，开心地笑。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "affection",
+        "tsukinomori",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "4d665e389f603a6a2da45519f3cd8fc93469398b7a3825df621d3c17c3d44a9f": {
+      "entry_id": "4d665e389f603a6a2da45519f3cd8fc93469398b7a3825df621d3c17c3d44a9f",
+      "content_sha256": "86f1434e8d4ffd42e6b02e3dcbd0a085d2f726dc679e54500505123538532f9f",
+      "relative_path": "memes/peek/005.gif",
+      "category": "peek",
+      "caption": "月之森校服祥子从墙后探出半张脸，睁大眼睛偷看。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "peek",
+        "tsukinomori",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "e10155904375d666fa8d830e494e06b8e96598d7a542fcb1d4e3bbb73e72ce12": {
+      "entry_id": "e10155904375d666fa8d830e494e06b8e96598d7a542fcb1d4e3bbb73e72ce12",
+      "content_sha256": "a531aa84209056f476de8d32de89c90f894d32454fa4948ddbcfff65aa1bb43b",
+      "relative_path": "memes/reply/007.gif",
+      "category": "reply",
+      "caption": "月之森校服祥子抱着一包橙色零食，眼神发亮。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "reply",
+        "tsukinomori",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "023e602c58f6da15e3f19de3393c90198c971852a45f585f1c3c7cecff11bcb3": {
+      "entry_id": "023e602c58f6da15e3f19de3393c90198c971852a45f585f1c3c7cecff11bcb3",
+      "content_sha256": "869af44c25c8e18b7d9b962ae235995e22e7757907293b2c04536f6c9af4c53f",
+      "relative_path": "memes/refusal/010.gif",
+      "category": "refusal",
+      "caption": "月之森校服祥子抱着手臂摇头，头顶冒出一个红色叉号，表示拒绝、不行。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "refusal",
+        "tsukinomori",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "50bb5d1358c57a806c722b7c91e3fafa3f7b57098f6054ee0edc70463cd62568": {
+      "entry_id": "50bb5d1358c57a806c722b7c91e3fafa3f7b57098f6054ee0edc70463cd62568",
+      "content_sha256": "56999b479666d4c8d867c38abab5c83a9f85d2dd3ac7cd2a67e83f2a9779b2a2",
+      "relative_path": "memes/happy/044.gif",
+      "category": "happy",
+      "caption": "月之森校服祥子睁着明亮的大眼睛，双手摊开，开心地微笑。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "happy",
+        "tsukinomori",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "457cd28f889b197b09b6909ade9fb72456ec66316591f1195edd690853244be2": {
+      "entry_id": "457cd28f889b197b09b6909ade9fb72456ec66316591f1195edd690853244be2",
+      "content_sha256": "27eef814ce9e27b8ebdbbc7d6dd4c1a6932a5a00ddb04391a99bed83bf384229",
+      "relative_path": "memes/happy/045.gif",
+      "category": "happy",
+      "caption": "月之森校服祥子眼神柔和，嘴角带笑，气质温柔。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "happy",
+        "tsukinomori",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "3821166237b9fc77bbc7307f69359815524efbc614c8f3c6abfaf70fb17743bc": {
+      "entry_id": "3821166237b9fc77bbc7307f69359815524efbc614c8f3c6abfaf70fb17743bc",
+      "content_sha256": "7d87cae1b2e768828248a9f6e785c8358e1f58713c11502c3b638b3d287b21d9",
+      "relative_path": "memes/angry/017.gif",
+      "category": "angry",
+      "caption": "月之森校服祥子皱眉瞪着前方，举起黑手套握紧拳头，气呼呼地抗议。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "angry",
+        "tsukinomori",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "2f3b477144be0312673b15d405de43ce4cf34a83dc87c9c0f83a09df22eaa286": {
+      "entry_id": "2f3b477144be0312673b15d405de43ce4cf34a83dc87c9c0f83a09df22eaa286",
+      "content_sha256": "776d3b2048f58ae12bf9f33b0ea95a1df8b961d5585fc5e79c587ae22ef73d81",
+      "relative_path": "memes/sad/023.gif",
+      "category": "sad",
+      "caption": "月之森校服祥子躲在写着“求收养”的纸牌后，可怜巴巴地请求收留。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "sad",
+        "tsukinomori",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "ed1e2676a2641b3697166d87382a9d92bc99e1005649654c7d46ead27db9c0dc": {
+      "entry_id": "ed1e2676a2641b3697166d87382a9d92bc99e1005649654c7d46ead27db9c0dc",
+      "content_sha256": "c5c2a2e088033e0d7f1a961e85a32e0132d5cefa04bba9d7c8dd8443c462cf05",
+      "relative_path": "memes/teasing/020.gif",
+      "category": "teasing",
+      "caption": "月之森校服祥子睁大眼睛，嘴里含着白色物件，一脸呆住。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "teasing",
+        "tsukinomori",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "62af5b92257adc37aa0cfc5ab074d4efd07a2ab2600369bacf2fcd6fd02b3531": {
+      "entry_id": "62af5b92257adc37aa0cfc5ab074d4efd07a2ab2600369bacf2fcd6fd02b3531",
+      "content_sha256": "74fa95049275d1311ce7169eae7ac81e39e60bf75bbd3312264f48df0ded3bf3",
+      "relative_path": "memes/cool/017.gif",
+      "category": "cool",
+      "caption": "月之森校服祥子端着杯子闭眼喝东西，吃得很满足。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "cool",
+        "tsukinomori",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "5824dbc71a10ed1d53bf2949432fec11ca0880069818bb976fa96470ddb64f21": {
+      "entry_id": "5824dbc71a10ed1d53bf2949432fec11ca0880069818bb976fa96470ddb64f21",
+      "content_sha256": "24b1d49cdf7166d6f4597bfc55e0422a3afcb16f76babdd44d3f6bf534a51444",
+      "relative_path": "memes/shy/007.gif",
+      "category": "shy",
+      "caption": "月之森校服祥子双手握在胸前，脸颊泛红，害羞地微笑。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "shy",
+        "tsukinomori",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "057371a84731f1335f1ac00f1243839026890e04cdc3517932eecd9bebc661ec": {
+      "entry_id": "057371a84731f1335f1ac00f1243839026890e04cdc3517932eecd9bebc661ec",
+      "content_sha256": "fc103348a25e2f1cc15c1c0dd4c41a68169612f74f266f8e37f0f0827dd8d207",
+      "relative_path": "memes/confused/017.gif",
+      "category": "confused",
+      "caption": "月之森校服祥子半睁着眼，背景是数学公式，一副听课听到走神的困惑模样。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "confused",
+        "tsukinomori",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "b905a8b54b5e33d6260939e19b1c6c86dda6a593f60f53726f627a38cac0caed": {
+      "entry_id": "b905a8b54b5e33d6260939e19b1c6c86dda6a593f60f53726f627a38cac0caed",
+      "content_sha256": "6765b3174a2188c0c730063775c7ca08457adc46464d77ec5173b586decbf886",
+      "relative_path": "memes/teasing/021.gif",
+      "category": "teasing",
+      "caption": "月之森校服祥子闭眼把拳头放在嘴边，害羞地笑。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "teasing",
+        "tsukinomori",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "3070f8e3ce7292d8450b1b4389508c6877e328608322a1a0cd037847526452f4": {
+      "entry_id": "3070f8e3ce7292d8450b1b4389508c6877e328608322a1a0cd037847526452f4",
+      "content_sha256": "7d1ca83cfc8e93d0d5185a589d5ec6dd75a209fed6f79cb0184bd095eb4f7051",
+      "relative_path": "memes/dazed/022.gif",
+      "category": "dazed",
+      "caption": "月之森校服祥子闭着眼睛，安静地低头打盹。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "dazed",
+        "tsukinomori",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "a4067d379aea0a2553d8705ccf8f73b80228c504971a25870e3bb159b6afe7f3": {
+      "entry_id": "a4067d379aea0a2553d8705ccf8f73b80228c504971a25870e3bb159b6afe7f3",
+      "content_sha256": "122ec392ee11d76358cfd5a31012d4f77839ba1613ee8d0dbe657570f4121233",
+      "relative_path": "memes/teasing/022.gif",
+      "category": "teasing",
+      "caption": "月之森校服祥子竖起手指、眼神斜看，像在思考或提醒。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "teasing",
+        "tsukinomori",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "38ac4c58218bfaed0295a06ba64ffb7074eec6a0d8f6c79da35840127c966c69": {
+      "entry_id": "38ac4c58218bfaed0295a06ba64ffb7074eec6a0d8f6c79da35840127c966c69",
+      "content_sha256": "d873f2d4beb3b8a269b1dc52226c694dae45c20fd52e3ed439be1e87099957f6",
+      "relative_path": "memes/cool/018.gif",
+      "category": "cool",
+      "caption": "月之森校服祥子捧着绿色杯子和饭团，闭眼酷酷地吃喝。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "cool",
+        "tsukinomori",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "6d483d09da138bcb96b2ef3b273f6d667be1d306a033c1a01284e1e461049ebb": {
+      "entry_id": "6d483d09da138bcb96b2ef3b273f6d667be1d306a033c1a01284e1e461049ebb",
+      "content_sha256": "bcaf530c60bf3a73a744699e8d854430d7f65d8e2c2d3f2884e91379200ca4ac",
+      "relative_path": "memes/confused/018.gif",
+      "category": "confused",
+      "caption": "月之森校服祥子头顶橙色问号，闭眼笑着，一脸疑惑。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "confused",
+        "tsukinomori",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "5a5c0718558d9ad6365ae679a97af3cbad0a106f9fa6592b6b9d71b55a950665": {
+      "entry_id": "5a5c0718558d9ad6365ae679a97af3cbad0a106f9fa6592b6b9d71b55a950665",
+      "content_sha256": "c3791f4fa6fc953d01d79ac29be251faa178d2fd3d9fe53ee6559a8da14c45f0",
+      "relative_path": "memes/angry/018.gif",
+      "category": "angry",
+      "caption": "月之森校服祥子半垂着眼皮，面无表情，显得无语。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "angry",
+        "tsukinomori",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "1cc944eae021c477442511044d18896e4a54ef6f420a2bf955dcb1b952513eb8": {
+      "entry_id": "1cc944eae021c477442511044d18896e4a54ef6f420a2bf955dcb1b952513eb8",
+      "content_sha256": "8bca6a49336001f2495803cb9070584ae8c14797687b26bbdfea905dcce8611a",
+      "relative_path": "memes/teasing/023.gif",
+      "category": "teasing",
+      "caption": "月之森校服祥子坐在笔记本电脑前认真工作。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "teasing",
+        "tsukinomori",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "9fadab67d7abb8cdb0c41f3d1f2ed2750619e9bac6c12c2cb6b52950b18d8f2d": {
+      "entry_id": "9fadab67d7abb8cdb0c41f3d1f2ed2750619e9bac6c12c2cb6b52950b18d8f2d",
+      "content_sha256": "b8396728e5ff10cf05ab4260d35d95731cf1a85ea169c3b39a958a433a3642ef",
+      "relative_path": "memes/surprised/020.gif",
+      "category": "surprised",
+      "caption": "月之森校服祥子眼神发直、表情呆滞，像在发呆。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "surprised",
+        "tsukinomori",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "1b5c24ed8bddb7428e5546e99f98eb278a081e427f3e762f5550b4235ebb4b90": {
+      "entry_id": "1b5c24ed8bddb7428e5546e99f98eb278a081e427f3e762f5550b4235ebb4b90",
+      "content_sha256": "3f261d5ebe55f0b3e73947dfb52cc27e871e658a7a267d51a750eaf1256d7430",
+      "relative_path": "memes/panic/021.gif",
+      "category": "panic",
+      "caption": "月之森校服祥子紧闭双眼、鼓起嘴巴，脸都憋红了，像在闹别扭大哭。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "panic",
+        "tsukinomori",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "e09f42f6c798bd1dfd63461cc94fab6bc35d7543b9c4ac6c3d77d3e6947b5ba4": {
+      "entry_id": "e09f42f6c798bd1dfd63461cc94fab6bc35d7543b9c4ac6c3d77d3e6947b5ba4",
+      "content_sha256": "5bb8ea2f821064530a5f3bdf1e44598e747c92b0f96c2fa4cabf21a2a2f315b0",
+      "relative_path": "memes/teasing/024.gif",
+      "category": "teasing",
+      "caption": "月之森校服祥子闭眼露出得意又满足的微笑。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "teasing",
+        "tsukinomori",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "802310ea9f00bed0b0da6e389137ffd510423df92abbccfd00a24448106485c7": {
+      "entry_id": "802310ea9f00bed0b0da6e389137ffd510423df92abbccfd00a24448106485c7",
+      "content_sha256": "bfaefbd976ff244b77b9cd187aacc5b628f29d935c2938dedc393320b307673f",
+      "relative_path": "memes/chill/005.gif",
+      "category": "chill",
+      "caption": "月之森校服祥子闭眼端着茶杯喝茶。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "chill",
+        "tsukinomori",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "2a2f5ab070a01ca2c9803943590e7ad5d1bae40010694f79da9e4198f0caca88": {
+      "entry_id": "2a2f5ab070a01ca2c9803943590e7ad5d1bae40010694f79da9e4198f0caca88",
+      "content_sha256": "08e45a5753546ed44431f65201657ef322681d1ca4ae28237f0eb006281d1111",
+      "relative_path": "memes/cheer/017.gif",
+      "category": "cheer",
+      "caption": "月之森校服祥子笑着竖起大拇指，周围闪着星光，热情点赞。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "cheer",
+        "tsukinomori",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "d1a581e9239ec82cfa1775babe70e7c3bae2ecfcc380f2d0a090f0343861b000": {
+      "entry_id": "d1a581e9239ec82cfa1775babe70e7c3bae2ecfcc380f2d0a090f0343861b000",
+      "content_sha256": "388e4fbe09d306dc1fa855944060dc406d20ca35d446aa148f4dbd237a947521",
+      "relative_path": "memes/refusal/011.gif",
+      "category": "refusal",
+      "caption": "月之森校服祥子半眯着眼伸手指向前方，冷冷地拒绝或制止。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "refusal",
+        "tsukinomori",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "2a00517223a31ee1b4d16222c2a58f0a8c0766267ba571c816dffc35b1891c31": {
+      "entry_id": "2a00517223a31ee1b4d16222c2a58f0a8c0766267ba571c816dffc35b1891c31",
+      "content_sha256": "d41bde9538805ad9149199ebb755eda9620905c2a183d46bc0caf345333634e5",
+      "relative_path": "memes/affection/024.gif",
+      "category": "affection",
+      "caption": "月之森校服祥子双眼闪着星星光，双手交握在胸前，满脸期待。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "affection",
+        "tsukinomori",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "13b9d056316576f277ae3887433f3d9281d0f951ba1c5cd92fe0ceb3983ca4c9": {
+      "entry_id": "13b9d056316576f277ae3887433f3d9281d0f951ba1c5cd92fe0ceb3983ca4c9",
+      "content_sha256": "e7b795c6cc93d3dffe51272f30903d17236a9ef8e498df0e146d260a834d6069",
+      "relative_path": "memes/affection/025.gif",
+      "category": "affection",
+      "caption": "月之森校服祥子双眼变成爱心，周围飘着粉色爱心，开心地笑。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "affection",
+        "tsukinomori",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "a1caa3a560639ad78408e08c27596761031837c85b7a7afc4947d2e14dc67f88": {
+      "entry_id": "a1caa3a560639ad78408e08c27596761031837c85b7a7afc4947d2e14dc67f88",
+      "content_sha256": "e1b734c321edd0ec84297fc982045b1c807c708c016ad2d67b6c434f0c2a8684",
+      "relative_path": "memes/surprised/021.gif",
+      "category": "surprised",
+      "caption": "月之森校服祥子睁大眼睛、嘴巴微张，一脸吃惊。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "surprised",
+        "tsukinomori",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "5e931420d70eb801539a1b7dca726c6e0f6a2cfef39e4671887204c6e99d0fb4": {
+      "entry_id": "5e931420d70eb801539a1b7dca726c6e0f6a2cfef39e4671887204c6e99d0fb4",
+      "content_sha256": "9ec07a74f1ac8d453dbe2ba8f9a3cb8ac73ecc5e75bf3da8c301f477b0e74a5d",
+      "relative_path": "memes/dazed/023.gif",
+      "category": "dazed",
+      "caption": "月之森校服祥子笑着抬起一只手，像在挥手打招呼。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "dazed",
+        "tsukinomori",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "145dd3ed57937645092cc5af313bc713fd2ccd8bd7671aeb4cc0990d6feee921": {
+      "entry_id": "145dd3ed57937645092cc5af313bc713fd2ccd8bd7671aeb4cc0990d6feee921",
+      "content_sha256": "82adbc287984aa5f3c2de34054c8f07c037d6f825e6997d93f3307086a25aae1",
+      "relative_path": "memes/sad/024.gif",
+      "category": "sad",
+      "caption": "月之森校服祥子半眯着眼，嘴角上扬，露出调皮得意的笑。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "sad",
+        "tsukinomori",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "a1bc09973761ccb9c807893acbbf40fa47fc4271db19b7d9b8529f82d078a6ac": {
+      "entry_id": "a1bc09973761ccb9c807893acbbf40fa47fc4271db19b7d9b8529f82d078a6ac",
+      "content_sha256": "8d4fdac18263b4767b48ecf7b21fd15f42b67be8a3f8f9ce3e6c1be81a28aa3b",
+      "relative_path": "memes/surprised/022.gif",
+      "category": "surprised",
+      "caption": "月之森校服祥子睁大滚圆的眼睛、脸色发白，吓呆了。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "surprised",
+        "tsukinomori",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "7f4a759c57e4b4c00c05a99e5b89cf51c8ced1d812a09b27fe9979fcd03409e7": {
+      "entry_id": "7f4a759c57e4b4c00c05a99e5b89cf51c8ced1d812a09b27fe9979fcd03409e7",
+      "content_sha256": "49c5eaa5a8bf9e4a2bf6f4fe00cca310ddcae13061dc974f366f33e758e6b2b3",
+      "relative_path": "memes/cheer/018.gif",
+      "category": "cheer",
+      "caption": "月之森校服祥子笑着举起红色“100”满分牌。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "cheer",
+        "tsukinomori",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "584b1133c4611d908c76fbb159874aea8f02e83ac53dc1a2128f5fb2133cf52f": {
+      "entry_id": "584b1133c4611d908c76fbb159874aea8f02e83ac53dc1a2128f5fb2133cf52f",
+      "content_sha256": "99768ed18d9c9becc0780195a87bd13a9f59c87ecb5ddf842c7a006aaf944f27",
+      "relative_path": "memes/happy/046.gif",
+      "category": "happy",
+      "caption": "月之森校服祥子睁着圆圆的大眼睛，张嘴开心地笑。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "happy",
+        "tsukinomori",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "2cf27ee26d4a7f57f72a5841e53b2220aabe05afc1d22684ea9e0a06a27b93b0": {
+      "entry_id": "2cf27ee26d4a7f57f72a5841e53b2220aabe05afc1d22684ea9e0a06a27b93b0",
+      "content_sha256": "913d636cf0ab3c2f9fbf9a2352d6bab51d846c9251d3e2a45432abb903738f65",
+      "relative_path": "memes/panic/022.gif",
+      "category": "panic",
+      "caption": "月之森校服祥子眼眶含泪，双手交握在胸前，委屈地快哭了。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "panic",
+        "tsukinomori",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    },
+    "4799722782ceeed7d1ef2add3d17f8826067a078986eb6b4c3d2c9071b274451": {
+      "entry_id": "4799722782ceeed7d1ef2add3d17f8826067a078986eb6b4c3d2c9071b274451",
+      "content_sha256": "1892cbc58e2b37ff72ab0417c3fa25dd3fe2186bfdbbd26f41a01f1c515f2c8d",
+      "relative_path": "memes/confused/019.gif",
+      "category": "confused",
+      "caption": "月之森校服祥子手指点着下巴，抬眼思考，一脸疑惑。",
+      "caption_status": "done",
+      "tags": [
+        "sakiko",
+        "confused",
+        "tsukinomori",
+        "gif"
+      ],
+      "provenance": "整理者人工视觉描述（含用户最新标注校准；v1.6 已排除 other 类别）"
+    }
+  }
+}

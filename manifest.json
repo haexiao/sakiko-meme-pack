@@ -1,0 +1,98 @@
+{
+  "schema_version": 1,
+  "id": "sakiko-meme-pack",
+  "name": "丰川祥子表情包",
+  "version": "1.6.0",
+  "description": "收录 314 张丰川祥子（Ave Mujica）动态表情（GIF），按聊天语义（情绪/用途）分为 20 个实际使用的类别；分类以用户最新人工标注为准，已移除 other 类别及其非表情主题图，并附带 314 条逐图中文语义描述（不含本机向量）。",
+  "author": "素材：花卤鸭炖蛋大世界（1群）画师与约稿者；整理：Haemoglobin",
+  "license": "仅限非商业同人使用；素材版权归原作者所有，详见 LICENSE-ASSETS.md",
+  "tags": [
+    "sakiko",
+    "togawa-sakiko",
+    "bang-dream",
+    "ave-mujica",
+    "anime",
+    "gif",
+    "chibi",
+    "non-commercial",
+    "chat-semantic",
+    "semantic",
+    "emotion"
+  ],
+  "icon": "previews/cover.jpg",
+  "previews": [
+    "previews/cover.jpg",
+    "previews/overview.jpg"
+  ],
+  "compat": {
+    "min_plugin_version": "4.0.0"
+  },
+  "categories": {
+    "happy": {
+      "description": "用于开心、大笑、庆祝、兴奋、积极明朗的回应，或明显愉快的正向情绪。"
+    },
+    "cheer": {
+      "description": "用于应援、加油、鼓掌、点赞、竖大拇指、举“100”满分牌、认同或夸奖对方。"
+    },
+    "affection": {
+      "description": "用于喜欢、比心、爱心眼、飞吻、摸头贴贴、感谢、撒娇示爱等亲密友好的表达。"
+    },
+    "shy": {
+      "description": "用于害羞、脸红、扭捏、被夸奖、不好意思或含蓄地期待。"
+    },
+    "teasing": {
+      "description": "用于调侃、坏笑、吐舌、装傻、小丑、拿着刀开玩笑、调皮捉弄等轻松吐槽；不用于恶意攻击。"
+    },
+    "cool": {
+      "description": "用于得意、装酷、戴墨镜、自信炫耀或中二气场全开。"
+    },
+    "angry": {
+      "description": "用于生气、抗议、怒气符号、鼓腮、喊叫或夸张的玩笑式威胁；避免用于真实冲突。"
+    },
+    "refusal": {
+      "description": "用于拒绝、禁止、制止、不行、不想听、嫌弃或伸手说“停”。"
+    },
+    "sad": {
+      "description": "用于难过、哭泣、委屈、被打击、阴暗低落、求收养、坐牢等受挫情绪。"
+    },
+    "panic": {
+      "description": "用于慌张、冒冷汗、紧张、害怕、尴尬到发慌等场景。"
+    },
+    "surprised": {
+      "description": "用于震惊、瞪大眼睛、意外、突然发现、张口结舌或惊喜。"
+    },
+    "confused": {
+      "description": "用于疑问、没听懂、思考中、满头问号、好奇或求知。"
+    },
+    "dazed": {
+      "description": "用于发呆、宕机、无语、无奈、死鱼眼、脑子转不动或彻底放空。"
+    },
+    "sleep": {
+      "description": "用于困、累、睡觉、打盹、躺平休息或准备下线。"
+    },
+    "chill": {
+      "description": "用于摸鱼、喝茶喝咖啡、悠闲放松、休息等与工作相对的惬意时刻。"
+    },
+    "fun": {
+      "description": "用于唱歌、跳舞、音乐、打游戏、拍照、开车、看戏、施魔法等娱乐活动。"
+    },
+    "money": {
+      "description": "用于钱、红包、付款、余额、发财、撒钱或与金钱奖励相关的玩笑。"
+    },
+    "greeting": {
+      "description": "用于打招呼、挥手、问好、HELLO、冒泡出现、上线报到。"
+    },
+    "peek": {
+      "description": "用于偷看、探头、从墙后门后或帘子后悄悄冒出来。"
+    },
+    "reply": {
+      "description": "用于普通对话回应、说话、提醒、举牌回复、点头或没有强烈情绪的中性互动。"
+    }
+  },
+  "extensions": {
+    "semantic": {
+      "version": 1,
+      "file": "semantic_metadata.json"
+    }
+  }
+}
